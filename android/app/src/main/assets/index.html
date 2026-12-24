@@ -60,6 +60,7 @@ button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid
 <header class="topbar"><div class="top-inner"><div class="brandmark"><div class="brand-icon">JX</div><div><div class="brand-name">LASU STUDY HUB</div><div class="brand-sub">By JagX &amp; JRILICENSE</div></div></div><div class="top-right"><strong>First Semester</strong>Personal learning workspace</div></div></header>
 <main id="app"></main>
 <footer>Made for focused learning<br><strong>BY JAGX &amp; JRILICENSE</strong><br><span>Confirm provisional course outlines with your lecturers.</span></footer>
+<script src="deep-lessons.js"></script>
 <script>
 const raw=[
 ["COS 107","PYTHON PROGRAMMING I","Very High","Introduction to programming|Programming languages and their types|Introduction to Python|Python setup and editor|First Python program|Syntax and indentation|Comments|Variables and constants|Integers floats strings booleans|Type conversion|Arithmetic operators|Comparison operators|Logical operators|Assignment operators|User input|print output|if elif else|Nested conditions|for and while loops|break and continue|String operations|Lists|Tuples and dictionaries|Sets|Functions and parameters|Return statements|Modules|Error handling|File handling|Problem solving|Simple Python projects"],
@@ -151,6 +152,8 @@ else if(screen==="group")renderGroup();
 else renderCourse();
 }
 function lessonFor(c,t){
+const deep=window.DEEP_LESSONS && window.DEEP_LESSONS[c.code] && window.DEEP_LESSONS[c.code][t];
+if(deep) return deep;
 const exact={
 "Introduction to Python":["Python is a high-level, general-purpose programming language designed to make code readable. A program is a set of instructions that a computer follows to perform a task. Python is widely used in automation, data analysis, web development and artificial intelligence.","A Python program is normally written in a .py file and executed by the Python interpreter. The interpreter reads the instructions and reports syntax or runtime errors. Python uses indentation to show blocks of code, so consistent spacing is essential.","Example: print(2 + 3) displays 5. The print function sends information to the output screen, while the expression 2 + 3 is evaluated first.","Do not confuse Python with the interpreter: Python is the language; the interpreter is the program that executes Python code."],
 "Variables and constants":["A variable is a named reference used to store or refer to a value while a program runs. It lets a program keep information and use it later. In Python, a variable is created when a value is assigned to a name.","Example: score = 18 stores the value 18 under the name score. If the program later executes score = score + 2, the value becomes 20. Python determines the type from the assigned value.","Use meaningful names such as student_name or total_score. A constant is a value intended not to change; Python conventionally writes constant names in uppercase, such as MAX_SIZE = 100.","A common error is using a variable before assigning it, or misspelling its name."],
