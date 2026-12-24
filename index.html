@@ -1134,6 +1134,728 @@ Object.assign(exact,{
 "An automatic contents page depends on correctly applied heading styles. Update the table before submission and check that references match the citations in the document."
 ]
 });
+Object.assign(exact,{
+"Meaning and definition of a computer":[
+"A computer is an electronic, programmable device that accepts data as input, processes it under the control of instructions, stores data or results, and produces information as output. The word programmable means that the computer can perform different tasks when given different programs.",
+"A computer system is more than the physical machine. It includes hardware, software, data, people and procedures. The processor executes instructions, memory holds active information, storage keeps files and input/output devices connect the system to users.",
+"Example: a calculator application receives two numbers, performs the requested operation and displays the result. A university registration system accepts student and course details, checks rules and stores registration records.",
+"In an examination, define the computer and explain the input-process-output-storage cycle. Avoid describing a computer only as a machine for typing or accessing the internet."
+],
+"Analog digital and hybrid computers":[
+"Analog computers represent information using continuously varying physical quantities, such as voltage or mechanical movement. Digital computers represent information using discrete values, commonly binary digits 0 and 1. Hybrid computers combine features of analog measurement or processing with digital control and computation.",
+"Analog systems can be useful when directly modelling continuous processes. Digital systems are widely used because data can be stored, copied and processed reliably using discrete representations. Hybrid systems can acquire real-world signals and then use digital computation to analyse or control them.",
+"Example: a digital laptop is a digital computer. A system that reads an analog temperature sensor and uses a digital processor to control an industrial process has hybrid characteristics.",
+"Do not classify computers by their physical size when the question asks about data representation. The terms analog, digital and hybrid describe how information is handled."
+],
+"System and application software":[
+"System software manages the computer's resources and provides an environment in which applications run. It includes operating systems, device drivers, utilities and language-support tools. Application software is designed to help users perform particular tasks.",
+"An operating system manages memory, processes, files, devices and user access. Utilities perform maintenance tasks such as backup, compression and malware scanning. Applications include word processors, browsers, spreadsheets, graphics tools and accounting packages.",
+"Example: Windows or Linux is system software; a spreadsheet program used to calculate student scores is application software. The application relies on system software to access files, memory and the display.",
+"Classify software by its purpose, not by whether it is free or paid. A browser is an application even though it is essential for many users."
+],
+"Internet and World Wide Web":[
+"The internet is a global system of interconnected networks that communicate using standard protocols such as the Internet Protocol suite. The World Wide Web is one service that operates over the internet and provides linked resources accessed using web browsers.",
+"The web uses technologies such as URLs, HTTP or HTTPS, web servers, browsers and hyperlinks. Other internet services include email, file transfer, voice and video communication, remote access and online gaming.",
+"Example: when a student enters a web address, the browser uses networking services to request a page from a server and displays the returned content. Email also uses the internet, but it is not itself the World Wide Web.",
+"Do not use internet and web as identical terms. The web is a service that depends on the wider internet infrastructure."
+],
+"Everyday applications":[
+"Computers are used in education, communication, banking, health, transport, engineering, entertainment, government and scientific research. Their value comes from processing data quickly, storing records, automating repeated work and connecting people and systems.",
+"In education, computers support learning platforms, online libraries, simulations and document creation. In banking they support transaction processing and account management. In healthcare they assist record keeping, imaging and clinical administration.",
+"Example: a student may use a phone to read lecture materials, a laptop to prepare an assignment, a network to submit it and a cloud service to keep a backup. Each use depends on hardware, software and data.",
+"Applications create risks as well as benefits. Consider privacy, security, accessibility, reliability and the possibility of incorrect data whenever computers are used."
+],
+"Generations of programming languages":[
+"Programming-language generations are a broad teaching classification that describes increasing levels of abstraction. First-generation languages are machine code; second-generation languages are assembly; third-generation languages are high-level procedural languages; fourth-generation languages emphasize higher-level problem or database descriptions; fifth-generation terminology is often used for constraint-based or logic-oriented approaches.",
+"The generations are not a simple ranking in which every later language is better for every purpose. Each generation reflects different ways of expressing instructions and different amounts of detail left for the programmer to manage.",
+"Example: writing processor instructions in binary is first-generation; using mnemonics such as ADD is second-generation; writing a Python or C program uses a high-level language. A database query language can be discussed as a higher-level, task-oriented language.",
+"Textbooks may differ in how they label fourth- and fifth-generation languages. Use your lecturer's stated classification and explain the defining feature of each generation."
+],
+"Data types and structures":[
+"A data type specifies what kind of value a variable or expression can hold and what operations are valid for it. A data structure organizes values so they can be stored, accessed and updated efficiently.",
+"Primitive or basic types often include integers, real numbers, characters and Boolean values. Common data structures include arrays, lists, stacks, queues, linked lists, trees, records and dictionaries. The exact names depend on the language.",
+"Example: a list can store a sequence of marks and allow the program to process them in order. A dictionary can associate each student's ID with a corresponding record or value.",
+"Choose a structure based on the operations needed. A sequence, a key-value lookup and a first-in-first-out queue are different problems and may require different structures."
+],
+"Variables constants expressions":[
+"A variable is a named storage reference whose value may change during program execution. A constant is a named value intended to remain unchanged. An expression combines values, variables and operators to produce another value.",
+"Declarations and rules vary by language. Some languages require a type to be declared before use; others infer types from assigned values. Scope determines where a name can be accessed, while lifetime determines how long the associated storage or binding exists.",
+"Example: total = price * quantity is an expression assigned to total. If price is 500 and quantity is 3, the expression evaluates to 1500. A constant such as TAX_RATE may hold a fixed rate used in multiple calculations.",
+"Use meaningful names and initialize variables before reading them. Distinguish assignment from equality comparison, and check whether the language permits a value to be reassigned."
+],
+"Operators and control structures":[
+"Operators perform operations on data. Arithmetic operators calculate values; relational operators compare values; logical operators combine conditions; assignment operators store or update values. Some languages also provide bitwise, membership or identity operators.",
+"Control structures determine the order in which statements execute. Sequence runs statements in order, selection chooses a path based on a condition, and iteration repeats a block while a condition or collection requires it.",
+"Example: a program may read a mark, use an if-else selection to decide pass or fail, and then use a loop to process marks for every student. The arithmetic operator calculates the average; a comparison operator tests the threshold.",
+"Draw or trace the execution path for nested decisions and loops. Make sure each loop has a termination condition and each branch handles all required cases."
+],
+"Procedures and functions":[
+"A procedure is a named block of instructions that performs a task. A function is similar but is commonly defined as a subprogram that returns a value. Terminology varies across languages, and some languages use the word function for both.",
+"Subprograms support modularity, reuse, testing and separation of concerns. Parameters allow information to be passed into a subprogram; arguments are the actual values supplied at a call. A return value can be used by the calling code.",
+"Example: a calculate_average procedure may receive a list of marks, calculate their total and return the average. A separate display_result function can present the result to the user.",
+"Keep each subprogram focused and describe its inputs, outputs and side effects. Avoid large functions that do many unrelated tasks."
+],
+"Programming paradigms":[
+"A programming paradigm is a general style or model of organizing and expressing programs. It influences how a programmer represents data, decomposes a problem and controls computation.",
+"Common paradigms include procedural programming, object-oriented programming, functional programming, declarative programming and logic programming. Many modern languages support more than one paradigm, allowing programmers to combine approaches.",
+"Example: a procedural solution may use a sequence of functions; an object-oriented solution may model a student as an object; a functional solution may transform a list of marks using functions without modifying shared state.",
+"Do not confuse a paradigm with a programming language. A language may support several paradigms, and the most appropriate approach depends on the problem."
+],
+"Language comparison":[
+"Programming languages can be compared using criteria such as readability, writability, reliability, performance, portability, memory control, security, ecosystem, learning curve and suitability for a task.",
+"A comparison should consider the context. A language suitable for systems programming may offer low-level control, while a language suited to rapid data analysis may provide extensive libraries and convenient data structures.",
+"Example: when comparing Python and C for a small data-processing task, consider development speed and library support as well as runtime performance and memory control. The result depends on the task's requirements.",
+"Avoid saying one language is simply the best. State the evaluation criteria and explain the trade-offs that matter for the stated project."
+],
+"Advantages and disadvantages":[
+"Every programming language and paradigm has strengths and limitations. High-level languages commonly improve readability and development speed, while lower-level languages can provide detailed control over hardware and resource usage.",
+"Trade-offs may involve execution speed, portability, safety, memory management, development cost, available libraries and the complexity of maintaining a large codebase. A language's ecosystem and developer skills also affect project decisions.",
+"Example: Python can make a data-analysis prototype concise because many libraries already exist. A performance-critical embedded component may need a language and runtime with tighter resource control.",
+"Evaluate a language against the actual application. A feature that is an advantage in one project can become a limitation in another."
+],
+"Empty and universal sets":[
+"The empty set is a set containing no elements, represented by ∅ or {}. It is different from a set containing the empty set as an element: ∅ has no members, while {∅} has one member, namely the empty set.",
+"The universal set U contains all objects under consideration in a particular problem. Its membership depends on the context, and complements are defined relative to this universe.",
+"Example: if U = {1,2,3,4,5} and A = {2,4}, then the complement of A in U is {1,3,5}. A set with no members in this universe is ∅.",
+"Do not assume the universal set means every object in existence. It is the complete collection relevant to the problem."
+],
+"Equal and equivalent sets":[
+"Two sets are equal when they contain exactly the same elements, regardless of the order in which the elements are written. Two finite sets are equivalent when they have the same number of elements, even if their actual members differ.",
+"Set equality is written A = B. Equivalence is often expressed by saying the sets have equal cardinality. Equality implies equivalence for finite sets, but equivalence does not necessarily imply equality.",
+"Example: A = {1,2,3} and B = {3,2,1} are equal. C = {a,b,c} is equivalent to A because both contain three elements, but C is not equal to A.",
+"Compare membership to test equality; count the elements to test equivalence. Do not confuse order or spelling with set membership."
+],
+"Subsets and proper subsets":[
+"A set A is a subset of B when every element of A is also an element of B. This is written A ⊆ B. A is a proper subset of B when A is a subset but A is not equal to B, often written A ⊂ B.",
+"The empty set is a subset of every set, and every set is a subset of itself. If a set has n distinct elements, it has 2ⁿ subsets, including the empty set and the set itself.",
+"Example: A = {1,2} is a proper subset of B = {1,2,3}. The set {1,4} is not a subset of B because 4 is not a member of B.",
+"Check every element of the proposed subset. One missing member is enough to show that the subset relationship is false."
+],
+"Finite and infinite sets":[
+"A finite set contains a fixed number of elements. An infinite set does not contain a finite number of elements. The number of distinct members of a finite set is its cardinality.",
+"Finite sets can be counted and represented in a list, although a very large set may be impractical to list. Infinite sets include the natural numbers, integers and real numbers. Some infinite sets are countably infinite and others are uncountable.",
+"Example: {Monday, Tuesday, Wednesday, Thursday, Friday} is finite with cardinality 5. The set of positive integers {1,2,3,...} is infinite.",
+"The ellipsis in a set description may indicate a continuing pattern. Explain why it continues indefinitely rather than treating it as a long finite list."
+],
+"Set notation":[
+"Set notation uses symbols to express membership and relationships compactly. Common symbols include ∈ (belongs to), ∉ (does not belong to), ⊆ (subset), ∪ (union), ∩ (intersection), ∅ (empty set), U (universal set) and A′ or Aᶜ (complement).",
+"Set-builder notation describes members by a condition. For example, {x ∈ Z : x is even} represents all even integers. The colon or vertical bar means 'such that'.",
+"Example: if A = {2,4,6}, then 4 ∈ A, 5 ∉ A and {2,4} ⊆ A. The statement 4 ⊆ A would be incorrect because 4 is an element, not a set in this expression.",
+"Be careful about the difference between an element and a subset. The symbols ∈ and ⊆ do not mean the same thing."
+],
+"Set laws":[
+"Set laws are identities that describe how union, intersection and complement behave. They help simplify expressions and prove relationships between sets.",
+"Important laws include commutative laws (A ∪ B = B ∪ A; A ∩ B = B ∩ A), associative laws, distributive laws, identity laws, complement laws and De Morgan's laws: (A ∪ B)′ = A′ ∩ B′ and (A ∩ B)′ = A′ ∪ B′.",
+"Example: by De Morgan's law, 'not in A or B' means an element is not in A and is not in B. If a problem gives a universal set, the complement is always taken relative to that set.",
+"Use Venn diagrams to check set identities visually, then use the correct symbolic law in written solutions. Keep parentheses and complements in their correct positions."
+],
+"Cardinality":[
+"Cardinality is the number of distinct elements in a finite set. It is written n(A) or |A|. Repeated elements are counted once because sets contain distinct members.",
+"For two finite sets, n(A ∪ B) = n(A) + n(B) − n(A ∩ B). The intersection is subtracted because its members were counted once in each set when the two separate cardinalities were added.",
+"Example: if 18 students study Mathematics, 14 study Physics and 6 study both, the number studying at least one is 18 + 14 − 6 = 26.",
+"In word problems, distinguish 'at least one' (union), 'both' (intersection) and 'neither'. Draw a Venn diagram and fill the shared region first."
+],
+"Set word problems":[
+"Set word problems describe groups that may overlap, such as students taking different courses, people using different services or objects satisfying different conditions. The task is to translate the wording into set operations and calculate the required number.",
+"For two sets, place the intersection count in the overlap first. Subtract it from each set's total to find the 'only' regions. Add the regions to get the union, and subtract the union from the universal total to find neither.",
+"Worked example: out of 40 students, 22 study Mathematics, 17 study Physics and 8 study both. Mathematics only = 22 − 8 = 14; Physics only = 17 − 8 = 9; at least one = 14 + 8 + 9 = 31; neither = 40 − 31 = 9.",
+"Read the wording carefully and avoid double counting the intersection. Check that all separate Venn regions sum to the total population."
+],
+"Number systems":[
+"A number system is a way of representing numbers. The real number system includes rational and irrational numbers; rational numbers can be expressed as a ratio of integers with a non-zero denominator, while irrational numbers cannot be expressed in that form.",
+"Common classifications include natural numbers, whole numbers, integers, rational numbers, irrational numbers and real numbers. The exact convention for whether zero belongs to the natural numbers can vary between courses.",
+"Example: −3 is an integer and rational number; 0.75 = 3/4 is rational; √2 is irrational; 5 is a natural number under the common positive-integer convention.",
+"Know the containment relationships: natural numbers are within whole numbers, integers, rational numbers and real numbers. Not every real number is rational."
+],
+"Algebraic expressions":[
+"An algebraic expression combines variables, constants and operations. A term is a part separated by addition or subtraction; a coefficient multiplies a variable; like terms have the same variable part raised to the same powers.",
+"Simplification combines like terms and applies the laws of arithmetic. Brackets can be expanded using the distributive law: a(b + c) = ab + ac. Substitution means replacing variables with given values.",
+"Example: 3x + 2x − 4 + 7 simplifies to 5x + 3. If x = 2, the expression has value 5(2) + 3 = 13.",
+"Only like terms can be combined. 2x and 2x² are unlike terms because their powers differ."
+],
+"Simultaneous equations":[
+"Simultaneous equations are two or more equations that must be satisfied by the same set of unknown values. For two linear equations in x and y, the solution is the point where both equations are true.",
+"Common methods include substitution, elimination and graphical intersection. In elimination, multiply equations if necessary so one variable has opposite or equal coefficients, then add or subtract to remove it.",
+"Worked example: x + y = 7 and x − y = 1. Adding gives 2x = 8, so x = 4. Substitute into x + y = 7 to get y = 3. Both equations are satisfied.",
+"Always substitute the final pair into every original equation. Two lines may intersect once, be parallel with no solution, or coincide with infinitely many solutions."
+],
+"Inequalities":[
+"An inequality compares quantities using symbols such as <, >, ≤ and ≥. Solving an inequality means finding all values of the variable that make the statement true.",
+"Perform the same addition or subtraction on both sides. Multiplying or dividing both sides by a negative number reverses the inequality sign. Solutions can be shown using interval notation or a number line.",
+"Worked example: 2x + 3 < 11 gives 2x < 8 and x < 4. If instead −2x < 8, division by −2 reverses the sign and gives x > −4.",
+"Do not forget to reverse the sign when multiplying or dividing by a negative. Check a test value from the proposed solution region."
+],
+"Introduction to statistics":[
+"Statistics is the discipline concerned with collecting, organizing, presenting, analysing and interpreting data. It helps researchers summarize observations, identify patterns and support decisions while accounting for variation and uncertainty.",
+"A statistical investigation begins with a clear question and a defined population. The investigator selects variables, chooses a data collection method, obtains observations, organizes the data and selects suitable summaries or analyses.",
+"Example: a lecturer may collect marks from a class, summarize them with a frequency table, calculate the mean and median, and use a graph to examine the distribution.",
+"Statistics does not remove uncertainty or guarantee a correct conclusion. The quality of the result depends on the sampling method, measurement quality and analysis."
+],
+"Meaning and definition":[
+"Statistics is commonly used in two connected senses: numerical facts or data, and the methods used to collect, summarize, analyse and interpret those data. In a course such as MAT 161, the emphasis is on the methods of statistical description.",
+"Descriptive statistics provides an organized account of observed data through tables, charts and summary measures. The broader discipline also includes inferential methods that use samples to reason about populations.",
+"Example: a table of students' ages is a collection of statistics in the data sense; calculating the median age and constructing a histogram are statistical methods.",
+"State the intended meaning from the question. Do not define statistics only as numbers, because the discipline also includes the procedures used to understand them."
+],
+"Importance and applications":[
+"Statistics is important because it reduces large datasets to understandable summaries, supports comparison, reveals patterns and helps assess uncertainty. It is used in education, public health, business, government, engineering, science and social research.",
+"In education, statistics can summarize examination performance. In health, it can describe disease patterns and evaluate treatments. In business, it can support demand forecasting, quality control and customer analysis.",
+"Example: a school may compare average scores across classes, but it should also examine sample sizes and distributions before concluding that one teaching method is better.",
+"A statistical association does not automatically prove causation. Consider how data were collected, what variables were measured and whether other factors could explain the observed pattern."
+],
+"Parameter and statistic":[
+"A parameter is a numerical value describing a population, such as the population mean μ or population proportion. A statistic is calculated from sample observations, such as sample mean x̄ or sample proportion p̂.",
+"Parameters are often unknown because measuring an entire population may be impractical. Statistics are used to estimate parameters, and different samples can produce different statistic values because of sampling variation.",
+"Example: the true average score of every first-year student at a university is a population parameter. The average score of 100 selected students is a sample statistic.",
+"Identify the group being described. The same numerical formula may produce a parameter when applied to the whole population and a statistic when applied to a sample."
+],
+"Qualitative and quantitative data":[
+"Qualitative data describe categories or qualities, such as department, blood group or type of transport. Quantitative data represent numerical amounts or counts, such as height, age or number of books.",
+"Qualitative variables may be nominal, where categories have no natural order, or ordinal, where categories have an order. Quantitative variables may be discrete counts or continuous measurements.",
+"Example: a student's faculty is qualitative nominal; a satisfaction rating of poor, fair, good and excellent is qualitative ordinal; number of courses registered is quantitative discrete; time spent studying is quantitative continuous.",
+"Do not treat every number as a quantitative measurement. A phone number or student ID is a label even though it contains digits."
+],
+"Discrete and continuous data":[
+"Discrete data arise from counting and generally take separate, distinct values, often whole numbers. Continuous data arise from measurement and can take any value within a range, subject to the measuring instrument's precision.",
+"Examples of discrete variables include the number of students in a class and the number of books borrowed. Examples of continuous variables include mass, length, temperature and time.",
+"Example: a class may contain 42 students, not 42.6 students, so class size is discrete. A student's height may be 1.68 m or 1.681 m depending on the instrument, so height is continuous.",
+"Think about how the variable is generated. Counting items usually gives discrete data; measuring a magnitude usually gives continuous data."
+],
+"Primary and secondary data":[
+"Primary data are collected directly by the researcher for the specific investigation. Secondary data were previously collected by another person or organization, often for a different purpose, and are reused for the current study.",
+"Primary data methods include questionnaires, interviews, observations and experiments. Secondary sources include published reports, books, census records, administrative databases and existing research datasets.",
+"Example: surveying 100 LASU students about study habits produces primary data for that survey. Using a published university report on enrolment produces secondary data.",
+"Evaluate relevance, date, accuracy, collection method and possible bias when using secondary data. Primary data can also be biased if the survey design or sampling process is poor."
+],
+"Data collection":[
+"Data collection is the systematic process of obtaining observations relevant to a research question. The method should suit the variables, target population, available resources and ethical requirements.",
+"Common methods include questionnaires, interviews, observation, experiments and existing records. Researchers must define the population, choose a sampling method, design clear questions, train data collectors and protect participants' privacy.",
+"Example: to study students' travel time to campus, a researcher can define the target group, choose a representative sample, ask each participant for usual one-way travel time and record responses with a consistent unit.",
+"Leading questions, non-response and convenience sampling can introduce bias. Explain how the collection method may affect the quality of the results."
+],
+"Classification and presentation":[
+"Data classification organizes observations into meaningful groups or categories. Data presentation communicates the organized information using tables, charts, graphs or summary measures.",
+"Classification may be qualitative or quantitative, chronological, geographic or based on numerical intervals. A good table has a clear title, labelled rows and columns, consistent units and totals where appropriate.",
+"Example: a survey of students can be classified by faculty and presented in a frequency table. A bar chart can then compare the number of respondents in each faculty.",
+"Choose a presentation method that suits the data type and purpose. A histogram is appropriate for grouped continuous measurements, while a bar chart is often used for categories."
+],
+"Frequency polygons":[
+"A frequency polygon is a line graph used to represent a frequency distribution. For grouped data, plot each class midpoint on the horizontal axis and the corresponding class frequency on the vertical axis, then join adjacent points with straight lines.",
+"Class midpoint is the average of the lower and upper class boundaries. A frequency polygon can be drawn alone or over a histogram and is useful for comparing distributions when class intervals are comparable.",
+"Example: for class intervals 0–10, 10–20 and 20–30 with frequencies 3, 7 and 5, the midpoints are 5, 15 and 25. Plot (5,3), (15,7) and (25,5), then join the points.",
+"Use midpoints rather than class limits, label axes and units, and follow the lecturer's convention for closing the polygon at the ends."
+],
+"Ogives":[
+"An ogive is a cumulative frequency graph. A less-than ogive plots cumulative frequencies against upper class boundaries; a greater-than ogive plots cumulative frequencies against lower class boundaries.",
+"To construct a less-than ogive, calculate cumulative frequency from the first class, plot each cumulative total at the corresponding upper boundary and connect the points smoothly. The graph can help estimate the median, quartiles and percentiles.",
+"Example: if less-than cumulative frequencies at upper boundaries 10, 20 and 30 are 4, 11 and 18, plot (10,4), (20,11) and (30,18). The final cumulative frequency is the total number of observations.",
+"Label the cumulative-frequency axis and use class boundaries consistently. Do not plot ordinary class frequency when the graph requested is cumulative frequency."
+],
+"Measures of dispersion":[
+"Measures of dispersion describe how spread out data values are. They complement measures of central tendency because two datasets can have the same mean but very different variability.",
+"Common measures include range, interquartile range, variance and standard deviation. Range uses the extremes; IQR uses the middle 50%; variance and standard deviation use deviations from the mean.",
+"Example: datasets 4, 5, 6 and 4, 5, 20 have different ranges and spreads even though they share some values. A central measure alone would not describe the large outlier in the second set.",
+"Choose a measure suited to the data and explain what it says about variability. Standard deviation is sensitive to extreme values, while IQR is more resistant."
+],
+"Introduction to physics":[
+"Physics is the natural science that studies matter, energy, motion, forces and the fundamental interactions that explain natural phenomena. It uses observation, measurement, mathematical models and experiments to develop and test explanations.",
+"Physics begins with a question, identifies measurable quantities, develops a model or hypothesis, makes predictions and compares those predictions with experiments. Models are useful but have limits and assumptions.",
+"Example: to study a falling object, measure its displacement and time, estimate acceleration and compare the result with the gravitational model. Repeated experiments help identify measurement uncertainty.",
+"Explain physical ideas using both words and quantities. State assumptions such as negligible air resistance when applying simplified equations."
+],
+"Conservation of energy":[
+"The law of conservation of energy states that energy cannot be created or destroyed in an isolated system; it can be transferred between objects or transformed from one form to another. Total energy remains constant when all forms and transfers are included.",
+"Mechanical energy is the sum of kinetic and potential energy. In ideal situations with no non-conservative work, mechanical energy is conserved. Friction and air resistance can transfer mechanical energy into thermal energy and sound.",
+"Example: as a ball falls, gravitational potential energy decreases while kinetic energy increases. Ignoring air resistance, the total mechanical energy remains constant throughout the fall.",
+"Do not say energy disappears when an object stops. Identify where the energy has been transferred, such as thermal energy in the surroundings."
+],
+"Collisions":[
+"A collision is an interaction between objects over a relatively short time, during which they exert forces on one another and their momenta change. For an isolated system, total momentum is conserved during the collision.",
+"In an elastic collision, both total momentum and total kinetic energy are conserved. In an inelastic collision, momentum is conserved but kinetic energy is not; in a perfectly inelastic collision, the objects stick together after impact.",
+"Example: if two carts collide on a low-friction track, use conservation of momentum: m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂. For a perfectly inelastic collision, both carts share one final velocity.",
+"State whether the collision is elastic or inelastic before using kinetic-energy conservation. Momentum conservation requires that external impulse be negligible over the collision interval."
+],
+"Gravitation":[
+"Gravitation is the mutual attractive interaction between masses. Newton's law of universal gravitation states that the force magnitude between two point masses is F = Gm₁m₂/r², where r is the distance between their centres.",
+"The gravitational field strength near a planet is the force per unit mass. Near Earth's surface it is approximately 9.8 N kg⁻¹ or 9.8 m s⁻², with small variation by location and altitude. Weight is gravitational force, W = mg.",
+"Example: the weight of a 6 kg object near Earth's surface is approximately 6×9.8 = 58.8 N. Its mass remains 6 kg even if it is taken to another planet.",
+"Mass and weight are different quantities. Mass is measured in kilograms and is a measure of inertia; weight is a force measured in newtons."
+],
+"Properties of matter":[
+"Matter has physical properties that can be measured or observed, including mass, volume, density, temperature, elasticity, viscosity and pressure. The properties help describe materials and predict how they behave under different conditions.",
+"Some properties depend on the amount of material (extensive properties), such as mass and volume. Others are independent of sample size under the same conditions (intensive properties), such as density and temperature.",
+"Example: density is mass per unit volume, ρ = m/V. If a sample has mass 200 g and volume 50 cm³, its density is 4 g cm⁻³.",
+"Use consistent units and identify the condition under which a material property is measured. Temperature and pressure can affect many physical properties."
+],
+"Elasticity and Hooke law":[
+"Elasticity is the property of a material that allows it to return toward its original shape after a deforming force is removed, provided the material has not been permanently deformed. The elastic limit marks the range over which this recovery occurs.",
+"Stress is force per unit area, while strain is fractional deformation such as extension divided by original length. In the linear elastic region, stress is proportional to strain (Hooke's law for the material). For a spring, F = kx.",
+"Example: a spring with k = 40 N m⁻¹ is extended by 0.05 m within its elastic range. The applied force is F = 40×0.05 = 2 N.",
+"Do not assume proportionality continues indefinitely. Beyond the elastic limit, a material may not return to its original dimensions."
+],
+"Pressure and density":[
+"Pressure is force acting normally per unit area: P = F/A. Its SI unit is the pascal (Pa), equal to one newton per square metre. Density is mass per unit volume: ρ = m/V, measured in kg m⁻³ in SI.",
+"In a fluid at rest, pressure increases with depth due to the weight of fluid above. The hydrostatic pressure difference is ΔP = ρgh for a fluid of constant density in a uniform gravitational field.",
+"Example: a 200 N force spread over 0.5 m² produces pressure P = 200/0.5 = 400 Pa. A smaller contact area under the same force produces greater pressure.",
+"Keep pressure and force distinct, and convert area to square metres before using SI units. Do not confuse density with total mass."
+],
+"Physics laboratory introduction":[
+"A physics laboratory provides a controlled environment for testing physical relationships through measurement. Laboratory work links theoretical models to observations and helps students develop instrument skills, data analysis and scientific reporting.",
+"A typical practical follows a sequence: understand the aim, identify apparatus, draw or assemble the setup, control variables, take readings, repeat measurements, analyse uncertainty, plot graphs where required and write a conclusion.",
+"Example: in a pendulum experiment, vary its length while keeping the amplitude small, measure the time for several oscillations, calculate the period and investigate how period depends on length.",
+"A practical result should be supported by recorded observations, calculations and a discussion of uncertainty. Never invent readings to make a graph appear ideal."
+],
+"Measuring instruments":[
+"Measuring instruments are devices used to determine the magnitude of physical quantities. The appropriate instrument depends on the quantity, range, resolution, accuracy required and the experimental conditions.",
+"Examples include metre rules for length, balances for mass, stopwatches for time, thermometers for temperature, ammeters for current and voltmeters for potential difference. Vernier calipers and micrometer screw gauges measure small dimensions more precisely than a common ruler.",
+"Example: a metre rule can measure the length of a laboratory bench, while a micrometer may be more suitable for the small diameter of a wire.",
+"Check the zero reading and instrument range before use. Record the unit and estimate or report the uncertainty according to the instrument's resolution."
+],
+"Metre rule and tape":[
+"A metre rule is a graduated instrument commonly used to measure lengths up to about one metre. A measuring tape is flexible and can measure larger or curved distances. Both require careful alignment and viewing.",
+"Place the zero mark at one end of the object rather than assuming the physical edge of the rule is exactly zero. Read the scale at eye level to reduce parallax. If the zero end is damaged, use two readings and subtract them.",
+"Example: if the object begins at 1.2 cm and ends at 18.7 cm, its length is 18.7 − 1.2 = 17.5 cm.",
+"Record the precision supported by the scale. Do not report extra decimal places that the instrument cannot justify."
+],
+"Micrometer screw gauge":[
+"A micrometer screw gauge measures small thicknesses or diameters using a precision screw mechanism. It usually has an anvil, spindle, sleeve or main scale, thimble scale and ratchet.",
+"The reading combines the sleeve reading and the thimble reading multiplied by the least count. Check for zero error and apply its correction. The ratchet helps apply a consistent measuring force and avoids excessive tightening.",
+"Example method: if the sleeve reading is 5.5 mm, the thimble coincidence is 28 divisions and the least count is 0.01 mm, the observed reading is 5.5 + 0.28 = 5.78 mm before zero correction.",
+"Use the correct least count for the actual instrument. Avoid tilting the object and take repeated readings at different positions when the object may not be uniform."
+],
+"Stopwatch":[
+"A stopwatch measures elapsed time between two events. It can be digital or mechanical and may have a resolution such as 0.01 s or 0.1 s, depending on the instrument.",
+"Human reaction time affects manual timing. For periodic motion, measuring the time for many cycles and dividing by the number of cycles reduces the relative effect of starting and stopping uncertainty.",
+"Example: if 20 oscillations take 32.4 s, the average period is T = 32.4/20 = 1.62 s.",
+"Record the number of cycles and the total time. Do not confuse the time for one oscillation with the time for the complete set."
+],
+"Absolute relative and percentage errors":[
+"Measurement error describes the difference between a measured value and an accepted or reference value. Absolute error is the magnitude of this difference. Relative error compares the absolute error with the reference magnitude.",
+"Percentage error = (absolute error / reference value) × 100%. Relative error is dimensionless, while absolute error carries the unit of the measured quantity.",
+"Example: if the accepted length is 25.0 cm and the measured length is 24.5 cm, absolute error is 0.5 cm, relative error is 0.5/25.0 = 0.02, and percentage error is 2%.",
+"Use the accepted value specified by the question and keep units consistent. If no accepted value is available, report measurement uncertainty rather than inventing one."
+],
+"Recording observations":[
+"Recording observations means writing measured values and qualitative details systematically during an experiment. A good record allows another person to understand what was measured and how the data were obtained.",
+"Use a clear table with a title, variable names, units in headings and consistent decimal places. Record raw readings before making corrections or calculations, and note unusual events or experimental conditions.",
+"Example: a pendulum table might contain length L in metres, number of oscillations N, total time t in seconds and calculated period T = t/N in seconds.",
+"Never alter raw observations to fit a theory. Keep raw and processed data separate and explain any rejected measurement."
+],
+"Gradients and intercepts":[
+"The gradient of a straight line measures the rate at which the vertical variable changes relative to the horizontal variable. It is calculated as gradient = change in y / change in x. The vertical intercept is the predicted y-value when x equals zero.",
+"Choose two well-separated points on the best-fit line rather than reading only adjacent data points. Use the graph's scales carefully and include units in the gradient because it combines the units of both axes.",
+"Example: if a line passes through (2 s, 6 m) and (5 s, 15 m), its gradient is (15 − 6)/(5 − 2) = 3 m s⁻¹. The intercept can be found by extending the line to x = 0.",
+"The gradient depends on which variable is on each axis. State the axes and units before interpreting a gradient as speed, spring constant or another physical quantity."
+],
+"Acceleration due to gravity":[
+"Acceleration due to gravity is the acceleration of an object caused by gravitational attraction. Near Earth's surface, its magnitude is approximately 9.8 m s⁻², but experiments may give slightly different values because of location, measurement uncertainty and apparatus limitations.",
+"An experiment may estimate g using free fall or a simple pendulum. In the pendulum method, measure the length and period, then use g = 4π²L/T² under the small-angle approximation.",
+"Example: if L = 0.80 m and T = 1.80 s, then g ≈ 4π²(0.80)/(1.80²), approximately 9.75 m s⁻².",
+"Use the correct units and timing method. Report uncertainties and do not assume the experimental result must equal exactly 9.8."
+],
+"Density experiments":[
+"A density experiment determines mass and volume, then calculates density using ρ = m/V. The method depends on the shape and whether the sample is a regular solid, irregular solid, liquid or powder.",
+"For a regular object, measure its dimensions and calculate volume using an appropriate geometric formula. For an irregular solid that sinks and does not dissolve, water displacement can be used. For a liquid, measure a known volume and mass of the liquid.",
+"Example: if a metal sample has mass 54 g and volume 20 cm³, its density is 54/20 = 2.7 g cm⁻³.",
+"Read the measuring cylinder at eye level, account for the initial water level and avoid trapped air bubbles. Use consistent units and repeat readings where possible."
+],
+"Laboratory reports":[
+"A laboratory report records the purpose, method, observations, analysis and interpretation of an experiment. It allows a reader to understand what was done, assess whether the method was suitable and follow the reasoning behind the conclusion.",
+"A common structure includes title, aim, apparatus, theory or relevant formula, method, results table, sample calculations, graph, discussion, sources of error, conclusion and references where required.",
+"Example: a pendulum report should show how length was measured, how several oscillations were timed, how period was calculated, how the graph was constructed and how g was estimated.",
+"Write in a clear, objective style. The conclusion must follow from the actual observations and analysis, not from what the student expected to obtain."
+],
+"Introduction to biology":[
+"Biology is the scientific study of living organisms and life processes. It examines the structure, function, growth, origin, evolution, classification and interactions of organisms with one another and their environments.",
+"Biologists work at different scales, from molecules and cells to organisms, populations and ecosystems. The scientific method involves observation, asking questions, forming testable hypotheses, collecting evidence and revising explanations.",
+"Example: a biologist investigating plant growth may vary light intensity, keep other conditions controlled, measure growth and compare the results with a prediction.",
+"Distinguish observation from interpretation. Scientific conclusions must be based on evidence and may be revised when stronger evidence becomes available."
+],
+"Carbohydrates lipids and nucleic acids":[
+"Carbohydrates are organic molecules made mainly of carbon, hydrogen and oxygen. They include simple sugars and larger polysaccharides used for energy and structural support. Lipids include fats, oils, phospholipids and steroids; they are generally hydrophobic and have roles in energy storage and membranes.",
+"Nucleic acids are polymers of nucleotides. DNA stores hereditary information, while RNA participates in gene expression and protein synthesis. A nucleotide includes a sugar, phosphate group and nitrogenous base.",
+"Examples: glucose is a carbohydrate used in cellular respiration; triglycerides store energy; phospholipids form membrane bilayers; DNA contains genetic instructions.",
+"Do not describe lipids as polymers made of repeating sugar units. Learn the building blocks and functions of each macromolecule group."
+],
+"Plant and animal habitats":[
+"A habitat is the natural environment in which an organism lives and obtains the resources it needs. Habitats differ in abiotic conditions such as light, temperature, water, soil and salinity, as well as biotic factors such as food, predators and competitors.",
+"Organisms show adaptations that help them survive and reproduce in their habitats. These adaptations may be structural, physiological or behavioural. A habitat is not simply the country or location name; it includes the environmental conditions and resources.",
+"Example: a cactus has features such as a reduced leaf surface and water-storage tissues that help it survive in dry environments. Fish have gills and other adaptations for aquatic life.",
+"Distinguish habitat from ecological niche. Habitat describes where an organism lives; niche describes its role and way of life within the ecosystem."
+],
+"Proteins and biological functions":[
+"Proteins are biological macromolecules made of amino acids joined by peptide bonds. Their sequence and three-dimensional shape influence their function. Protein structure is commonly described at primary, secondary, tertiary and quaternary levels.",
+"Proteins perform many roles: enzymes catalyse reactions, antibodies support immune defence, transport proteins move substances, structural proteins support tissues and some proteins act as hormones or receptors.",
+"Example: haemoglobin is a protein in red blood cells that binds and transports oxygen. Amylase is an enzyme that helps break down starch.",
+"Heat or extreme pH can denature some proteins and change their shape, reducing function. Do not say all proteins serve only as building material."
+],
+"Plant and animal cells":[
+"Plant and animal cells are eukaryotic cells with a cell membrane, cytoplasm, nucleus and membrane-bound organelles. Both use mitochondria for much aerobic respiration and ribosomes for protein synthesis.",
+"Plant cells commonly have a cellulose cell wall outside the membrane, chloroplasts in photosynthetic tissues and a large central vacuole. Animal cells lack a cellulose cell wall and chloroplasts and often have smaller vacuoles.",
+"Example: a typical leaf cell may contain chloroplasts that capture light for photosynthesis. A muscle cell contains many mitochondria to support energy demand.",
+"Not every plant cell contains chloroplasts; root cells, for example, are generally not photosynthetic. Compare typical structures while avoiding claims that apply to every cell."
+],
+"Introduction to chemistry":[
+"Chemistry is the science of matter, its composition, structure, properties and the changes it undergoes. It explains how substances interact and how atoms and molecules are rearranged during chemical reactions.",
+"Chemistry connects observations at the visible scale with models of atoms, ions and molecules. The subject includes quantitative calculations, laboratory experiments, reaction patterns and the study of energy changes.",
+"Example: when magnesium reacts with oxygen, the metal and oxygen form magnesium oxide. A balanced equation represents the rearrangement of atoms while conserving each element.",
+"Distinguish physical changes from chemical reactions and support explanations with evidence such as formation of a new substance, gas, precipitate or energy change."
+],
+"Separation of mixtures":[
+"Mixtures can often be separated using physical methods because their components are not chemically bonded in a fixed compound. The choice of method depends on properties such as particle size, solubility, boiling point, magnetism and attraction to a stationary phase.",
+"Filtration separates an insoluble solid from a fluid. Evaporation or crystallization recovers dissolved solids. Distillation separates substances using differences in boiling behaviour. Chromatography separates components according to how they distribute between mobile and stationary phases.",
+"Example: sand and water can be separated by filtration. A salt solution can be evaporated to recover salt, while simple distillation can collect water as vapour condenses.",
+"Identify the physical property used by each method. Filtration will not separate dissolved salt from water because the salt particles pass through the filter with the solution."
+],
+"Protons neutrons electrons":[
+"Protons, neutrons and electrons are subatomic particles. Protons have a positive charge and are located in the nucleus; neutrons have no electric charge and are also in the nucleus; electrons have a negative charge and occupy orbitals around the nucleus.",
+"The proton number determines the element. In a neutral atom, the number of electrons equals the number of protons. Ions form when electrons are lost or gained; the nucleus normally remains unchanged in ordinary chemical reactions.",
+"Example: a neutral atom with 8 protons has atomic number 8 and is oxygen. If it has 10 electrons, it has gained two electrons and carries a 2− charge.",
+"Do not confuse the mass of an atom with its charge. Neutrons affect mass and isotopes; electrons determine the charge of ordinary ions."
+],
+"Atomic and mass numbers":[
+"The atomic number Z is the number of protons in the nucleus and identifies the element. The mass number A is the total number of protons and neutrons in a particular nucleus.",
+"Number of neutrons = A − Z. In a neutral atom, number of electrons = Z. For an ion, adjust the electron count according to the charge while keeping proton number fixed.",
+"Example: chlorine-35 has Z = 17 and A = 35, so it contains 17 protons and 18 neutrons. A neutral chlorine-35 atom has 17 electrons.",
+"Read isotope notation carefully and do not use the average relative atomic mass in place of the mass number for one specific isotope."
+],
+"Isotopes":[
+"Isotopes are atoms of the same element with the same number of protons but different numbers of neutrons. They therefore have the same atomic number but different mass numbers.",
+"Isotopes of an element generally have very similar chemical behaviour because they have the same electron arrangement when neutral, but their masses and nuclear stability can differ.",
+"Example: carbon-12 and carbon-14 both have 6 protons. Carbon-12 has 6 neutrons, while carbon-14 has 8 neutrons.",
+"Do not say isotopes have different proton numbers; that would make them different elements. Focus on the change in neutron number."
+],
+"Orbitals and electron arrangement":[
+"An orbital is a region of space around the nucleus described by a quantum-mechanical model where an electron is likely to be found. Orbitals are organized into subshells labelled s, p, d and f.",
+"Each orbital holds a maximum of two electrons with opposite spins. The s subshell has one orbital, p has three, d has five and f has seven. Electrons fill orbitals according to energy and the rules for pairing and spin.",
+"Example: the 2p subshell can hold up to six electrons because it contains three orbitals, each accommodating two electrons.",
+"Do not picture electrons as moving in fixed circular paths like planets. Orbitals are probability distributions, and the course may introduce them using simplified shell models."
+],
+"Groups and periods":[
+"A group is a vertical column in the periodic table; a period is a horizontal row. Elements in a group often share similar chemical properties because they have related valence-electron arrangements.",
+"The period number generally indicates the highest occupied principal energy level in the simple main-group model. Group positions help predict valence electrons, common ion charges and chemical reactivity.",
+"Example: sodium is in Group 1 and Period 3; magnesium is in Group 2 and Period 3; chlorine is in Group 17 and Period 3.",
+"Use the periodic table provided in the course and be careful about older group numbering systems that use A/B labels."
+],
+"Valency and oxidation numbers":[
+"Valency describes the combining capacity of an element, often expressed by the number of bonds or electrons involved in forming a compound. Oxidation number is a bookkeeping value assigned to atoms in compounds or ions under a set of rules.",
+"Oxidation numbers help track electron transfer in redox reactions. Common rules include an uncombined element having oxidation number zero, a monatomic ion having an oxidation number equal to its charge, and the sum of oxidation numbers equalling the total charge.",
+"Example: in H₂O, hydrogen is usually +1 and oxygen −2, giving a total of 2(+1) + (−2) = 0. In NaCl, sodium is +1 and chlorine −1.",
+"Valency and oxidation number are related in introductory examples but are not identical concepts. Follow the oxidation-number rules and verify the sum."
+],
+"Ionic covalent and metallic bonding":[
+"Ionic bonding is the electrostatic attraction between oppositely charged ions, commonly formed when electrons are transferred. Covalent bonding involves sharing one or more pairs of electrons between atoms. Metallic bonding involves metal cations attracted to delocalized electrons.",
+"Bonding type helps explain material properties. Ionic compounds often have high melting points and conduct electricity when molten or dissolved if mobile ions are present. Many covalent molecular substances have lower melting points, while metals conduct electricity due to mobile electrons.",
+"Example: sodium chloride is primarily ionic, water molecules contain covalent bonds, and copper has metallic bonding.",
+"Do not classify all substances simply by whether they contain a metal. Polyatomic ions and substances with mixed bonding features require attention to the actual bonding."
+],
+"Chemical equations":[
+"A chemical equation represents a chemical reaction using the formulae of reactants and products. Reactants are written on the left, products on the right and an arrow indicates the direction of the reaction.",
+"Coefficients show relative amounts in a balanced equation. State symbols can show solid (s), liquid (l), gas (g) and aqueous (aq) substances. Conditions such as heat or a catalyst may be written above the arrow.",
+"Example: 2Mg(s) + O₂(g) → 2MgO(s) states that magnesium reacts with oxygen to form magnesium oxide in a 2:1:2 coefficient ratio.",
+"Chemical formulae must be correct before balancing. Never change a formula's subscripts simply to make atom counts match."
+],
+"Avogadro constant":[
+"The Avogadro constant is the number of specified elementary entities in one mole. Its value is exactly 6.02214076 × 10²³ mol⁻¹ in the SI system.",
+"The entities may be atoms, molecules, ions, electrons or other specified particles. The mole connects microscopic particle counts to measurable amounts of substance.",
+"Example: 2 mol of oxygen molecules contain 2 × 6.022 × 10²³ molecules. The number of oxygen atoms is twice that number because each O₂ molecule contains two atoms.",
+"Always state which entity is being counted. Molecules and atoms are not interchangeable when a molecule contains more than one atom."
+],
+"Relative atomic and molecular masses":[
+"Relative atomic mass (Aᵣ) is the weighted mean mass of an element's atoms compared with one-twelfth of the mass of a carbon-12 atom. It accounts for the naturally occurring isotopes and their abundances.",
+"Relative molecular mass (Mᵣ) is the sum of the relative atomic masses of all atoms in a molecule. For ionic compounds, relative formula mass is used. These relative quantities are dimensionless.",
+"Example: for water H₂O using Aᵣ(H)=1 and Aᵣ(O)=16, Mᵣ = 2(1) + 16 = 18.",
+"Use the atomic masses supplied by the question or periodic table and count every atom in the formula, including those inside brackets."
+],
+"Molar mass":[
+"Molar mass is the mass of one mole of a substance. It is commonly expressed in grams per mole (g mol⁻¹). For a molecular substance, its numerical value in g mol⁻¹ corresponds to the relative molecular mass.",
+"To convert mass to amount, use n = m/M; to convert moles to mass, use m = nM. The formula applies to elements, molecules and ionic compounds when the correct molar mass is used.",
+"Example: water has molar mass approximately 18 g mol⁻¹. A sample of 36 g of water contains n = 36/18 = 2 mol.",
+"Keep units visible and ensure the molar mass formula includes every atom in the chemical formula."
+],
+"Boyle Charles and pressure laws":[
+"Boyle's law relates pressure and volume for a fixed amount of gas at constant temperature: P₁V₁ = P₂V₂. Charles's law relates volume and absolute temperature at constant pressure: V₁/T₁ = V₂/T₂.",
+"The pressure law (often called Gay-Lussac's law) relates pressure and absolute temperature at constant volume: P₁/T₁ = P₂/T₂. Temperature must be measured in kelvin for these relationships.",
+"Example: if a gas has volume 3 L at 300 K and is heated to 450 K at constant pressure, Charles's law gives V₂ = 3×450/300 = 4.5 L.",
+"Identify which variable remains constant before choosing a gas law. Convert Celsius to kelvin and keep pressure and volume units consistent."
+],
+"Solutions and solubility":[
+"A solution is a homogeneous mixture in which a solute is dissolved in a solvent. Solubility is the maximum amount of a solute that can dissolve in a given amount of solvent at a specified temperature and pressure.",
+"An unsaturated solution can dissolve more solute under the stated conditions; a saturated solution contains the maximum equilibrium amount; a supersaturated solution contains more dissolved solute than is normally stable at those conditions.",
+"Example: when salt dissolves in water, salt is the solute and water is the solvent. If more salt is added after saturation, some may remain undissolved.",
+"Solubility depends on the substance and conditions. Temperature affects many solid solutes, while gas solubility often decreases as temperature rises and increases with pressure."
+],
+"Neutralization":[
+"Neutralization is an acid-base reaction in which an acid reacts with a base. In a typical reaction between an acid and a hydroxide base, hydrogen ions and hydroxide ions combine to form water, while the remaining ions form a salt.",
+"Net ionic equation for a strong acid reacting with a strong hydroxide base is H⁺(aq) + OH⁻(aq) → H₂O(l). The exact salt and stoichiometric ratio depend on the acid and base.",
+"Example: H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O. Two moles of sodium hydroxide are required for each mole of sulfuric acid in this balanced reaction.",
+"Balance the equation and consider the number of acidic hydrogen ions and hydroxide ions. Neutralization does not always produce a solution with pH exactly 7, especially for weak acids or bases."
+],
+"Organic chemistry":[
+"Organic chemistry is the study of carbon-containing compounds, especially those with carbon-hydrogen bonds. Carbon forms four covalent bonds and can build chains, branches and rings, producing a very large variety of compounds.",
+"Introductory organic chemistry studies homologous series, functional groups, structural formulae, isomerism and characteristic reactions. Compounds may be saturated or unsaturated depending on the bonds between carbon atoms.",
+"Example: methane, ethane and propane are alkanes with general formula CₙH₂ₙ₊₂ for open-chain members. Ethene contains a carbon-carbon double bond and belongs to the alkene series.",
+"Learn how structure determines naming and chemical behaviour. Do not assume every carbon-containing substance is classified as organic under every convention; some simple carbon compounds are treated as inorganic."
+],
+"Types of libraries":[
+"Common types of libraries include academic, public, school, special and national libraries. They differ in the communities they serve, the resources they collect and the services they provide.",
+"Academic libraries support universities and colleges with textbooks, scholarly journals, databases and research assistance. Public libraries serve communities broadly. School libraries support the curriculum, while special libraries serve a focused organization or subject.",
+"Example: a university library may provide electronic journal access and subject databases for research, while a public library may focus on general reading, community learning and public information.",
+"Explain each type by its target users and purpose. A library's category is based on the service it provides, not simply whether it has computers."
+],
+"Library organization and sections":[
+"Libraries organize resources and services into sections so users can locate materials efficiently. Sections may include circulation, reference, periodicals, special collections, digital services, reserve collections and reading areas.",
+"The circulation section manages borrowing and returns. Reference services help users locate information. Periodicals contain journals, magazines and newspapers. Digital sections provide access to online resources and electronic databases.",
+"Example: a student who needs a textbook for home use may visit circulation, while a student searching for a journal article may use the electronic resources or reference service.",
+"Learn the actual layout of your LASU library because names and arrangements can vary. Follow staff guidance and library signage."
+],
+"Library rules":[
+"Library rules protect resources and provide a quiet, safe and fair environment for users. Rules commonly cover borrowing limits, return dates, noise, food and drink, personal belongings, handling of books and use of electronic devices.",
+"Borrowing rules identify who may take materials out and for how long. Users are expected to return books on time, avoid damaging resources, respect other readers and follow instructions for restricted collections.",
+"Example: a student borrowing a book should check the due date, keep the book in good condition and return or renew it according to the library's procedure.",
+"Specific rules differ between institutions. Follow the current LASU library policy rather than assuming another library's borrowing limits apply."
+],
+"Classification systems":[
+"A library classification system organizes materials by subject so that resources on related topics can be stored and found near one another. It assigns a notation or class mark that helps identify where an item belongs.",
+"Common systems include the Dewey Decimal Classification and Library of Congress Classification. Dewey uses numerical divisions of knowledge, while Library of Congress uses combinations of letters and numbers.",
+"Example: in Dewey Decimal Classification, the broad 500 class is associated with natural sciences and mathematics. A more detailed class number narrows the subject further.",
+"Do not confuse classification with cataloguing. Classification assigns a subject location; cataloguing creates a descriptive record that helps users search for the item."
+],
+"Locating books and resources":[
+"To locate a library resource, identify the information need, search the catalogue by title, author, subject or keyword, note the call number and check the item's availability and location.",
+"Call numbers organize materials on shelves. Library floor plans, subject guides and staff assistance can help locate specific sections. For electronic resources, search the library portal or database and check access requirements.",
+"Example: search for a textbook title in the OPAC, record the call number and section, then follow shelf labels to locate the item. If it is unavailable, check another edition or an electronic copy.",
+"Verify the edition and author, not just the title. Similar titles can refer to different books or different editions."
+],
+"Reference materials":[
+"Reference materials provide organized information for consultation rather than necessarily being read from beginning to end. Examples include dictionaries, encyclopedias, atlases, directories, handbooks, yearbooks, bibliographies and indexes.",
+"Dictionaries explain words and usage; encyclopedias summarize topics; atlases provide maps; directories list people or organizations; indexes point users to information within larger works.",
+"Example: a student checking the meaning of a technical term may use a dictionary, while a student seeking an overview of a broad topic may begin with an encyclopedia and then consult specialist books or articles.",
+"Check the authority, date and purpose of a reference source. An introductory summary is useful for orientation but may not be sufficient evidence for an academic argument."
+],
+"Online libraries and e-resources":[
+"Online libraries and electronic resources provide digital access to books, journals, articles, theses, databases and other learning materials. They may be accessed through a library portal, institutional subscription or open-access platform.",
+"Useful features include keyword search, filters, full-text access, citation export and links to related research. Access may require an institutional login or a university network connection.",
+"Example: a student searching a database for recent research on network security can use keywords, limit results by publication date and read the abstract before selecting a full paper.",
+"Check whether a source is peer-reviewed, current and relevant. A search result or downloadable PDF is not automatically a reliable academic source."
+],
+"Research and information literacy":[
+"Information literacy is the ability to recognize an information need, locate suitable sources, evaluate their quality, use information ethically and communicate findings effectively.",
+"A research process may include defining a question, choosing keywords, searching library catalogues and databases, evaluating authorship and evidence, taking notes, organizing sources and citing them accurately.",
+"Example: instead of searching only 'computers', a student researching phishing detection might search more focused terms such as email phishing detection methods and filter for scholarly publications.",
+"Evaluate authority, accuracy, purpose, relevance and currency. Avoid relying on a source simply because it appears near the top of a search result."
+],
+"Referencing and citations":[
+"Referencing acknowledges the sources used in an academic work. An in-text citation connects a claim or quotation to a full reference entry, allowing readers to identify and locate the source.",
+"Different styles such as APA, MLA, Chicago and IEEE use different formats. A reference usually contains information such as author, date, title and publication or retrieval details, arranged according to the selected style.",
+"Example: when paraphrasing an author's explanation of computer security, cite that source in the text and include the full source details in the reference list.",
+"Use the style specified by the lecturer and apply it consistently. Include citations for paraphrased ideas, not only for words copied exactly."
+],
+"Meaning and importance of communication":[
+"Communication is the process through which people create, send, receive and interpret messages. It allows people to exchange information, express ideas, coordinate work and build understanding.",
+"Effective communication requires an understandable message, a suitable channel, a receiver able to interpret it and feedback that helps confirm meaning. Context, culture, language and prior knowledge influence how a message is understood.",
+"Example: a lecturer gives assignment instructions, students ask questions and the lecturer clarifies the requirements. Feedback reduces misunderstanding and helps students complete the task correctly.",
+"Sending a message is not the same as achieving communication. Check whether the receiver understood the intended meaning."
+],
+"Types of communication":[
+"Communication can be classified by the channel and by the relationship between participants. Common forms include oral, written, non-verbal and visual communication; it may also be formal or informal.",
+"Oral communication includes lectures, discussions and phone calls. Written communication includes letters, emails and reports. Non-verbal communication includes gestures, posture and facial expression. Visual communication uses charts, diagrams and symbols.",
+"Example: a student presenting research uses spoken explanation, slides and body language together. A formal report uses written communication and must follow an appropriate structure.",
+"Select a channel that suits the purpose, audience and urgency. A chart may communicate numerical patterns more clearly than a long paragraph."
+],
+"Barriers to communication":[
+"Communication barriers are factors that prevent a message from being sent, received or understood accurately. They may be physical, psychological, linguistic, cultural, organizational or technological.",
+"Examples include noise, poor internet connection, unfamiliar vocabulary, language differences, assumptions, emotional stress, lack of attention and unclear instructions. Barriers may occur at the sender, channel or receiver stage.",
+"Example: a lecturer uses unfamiliar technical terms without explanation, so students misunderstand the assignment. Defining the terms and inviting questions can reduce the barrier.",
+"Identify the actual source of misunderstanding before suggesting a solution. Clear language, active listening, suitable channels and feedback help improve communication."
+],
+"Punctuation":[
+"Punctuation marks organize written language and help readers understand sentence structure, pauses, relationships and emphasis. Common marks include the full stop, comma, semicolon, colon, question mark, exclamation mark, apostrophe, quotation marks and parentheses.",
+"A full stop ends a declarative sentence. A comma separates items or clauses where appropriate. A colon introduces an explanation or list. A semicolon can link closely related independent clauses. An apostrophe marks possession or omitted letters in contractions.",
+"Example: 'The student brought a pen, a notebook and a calculator.' The commas separate items in a list. 'The result was clear: the method worked.' The colon introduces an explanation.",
+"Punctuation can change meaning. Do not use a comma to join two independent sentences without a suitable conjunction or punctuation mark."
+],
+"Vocabulary":[
+"Vocabulary is the set of words a person understands and uses. Academic vocabulary includes words that appear frequently in formal study and subject-specific terminology that carries precise meanings.",
+"Word meaning depends on context, word formation and usage. Synonyms may have similar meanings but differ in tone or grammatical behaviour. Understanding prefixes, roots and suffixes can help infer unfamiliar words.",
+"Example: the prefix 'inter-' often means between or among, as in international or interaction. In a passage, the surrounding sentence can help identify the intended meaning.",
+"Choose words for precision, not just complexity. A technically impressive word used incorrectly can weaken an academic answer."
+],
+"Summary writing":[
+"Summary writing condenses a longer passage into its main ideas using fewer words while preserving the author's central meaning. A good summary is accurate, concise, objective and written in the student's own words.",
+"Read the passage, identify the main argument and supporting points, remove repeated examples and minor details, then organize the essential ideas logically. Do not insert personal opinions unless the task explicitly asks for evaluation.",
+"Example: a long passage explaining causes, effects and prevention of water pollution may be summarized by stating the main causes, the principal consequences and the key prevention measures.",
+"Do not copy whole sentences without citation or change the author's meaning. Retain the central ideas and follow any word limit given."
+],
+"Formal and informal letters":[
+"A formal letter is used for official or professional communication, such as writing to a university office, employer or organization. An informal letter is written to friends or family and allows a more personal tone.",
+"A formal letter commonly contains the sender's address, date, recipient's address, salutation, subject line where appropriate, clear body paragraphs, closing and signature. The body should state the purpose early and provide relevant details politely.",
+"Example: a request to a university department should include the student's relevant details, a clear explanation of the request, supporting information and a respectful closing.",
+"Use the correct tone and layout for the audience. Avoid slang in formal letters and avoid an unnecessarily stiff style in personal communication."
+],
+"Academic writing":[
+"Academic writing communicates ideas, explanations and arguments in a clear, structured and evidence-based way. It usually values accuracy, logical organization, appropriate terminology and acknowledgement of sources.",
+"A strong academic paragraph often includes a topic sentence, explanation, supporting evidence or example and a link to the wider argument. Claims should be precise and references should follow the required citation style.",
+"Example: an assignment discussing network security should define the key concept, explain a risk such as phishing, support the discussion with credible sources and connect the evidence to the main question.",
+"Avoid unsupported generalizations, plagiarism, informal language where inappropriate and paragraphs that contain several unrelated ideas."
+],
+"Oral presentation":[
+"An oral presentation communicates information to an audience through spoken language, supported where useful by visual materials. Its effectiveness depends on clear organization, accurate content, audience awareness and delivery.",
+"A useful structure includes an introduction that states the topic and purpose, a body organized into key points, transitions between ideas and a conclusion that reinforces the message. Slides should support rather than replace the speaker.",
+"Example: a short presentation on cyber safety may introduce the problem, explain three common risks, describe practical protections and finish with a concise summary.",
+"Practise timing, speak clearly, make appropriate eye contact and check that visuals are readable. Do not overcrowd slides or simply read every sentence from them."
+],
+"ICT in education":[
+"ICT supports education through digital learning platforms, electronic libraries, communication tools, learning management systems, simulations and online assessment. It can extend access to learning materials and support collaboration beyond the classroom.",
+"Benefits include flexible access, multimedia explanations, faster feedback and opportunities for collaborative work. Challenges include unequal device or internet access, distraction, privacy risks, technical failure and the need for digital literacy.",
+"Example: an online learning platform can distribute lecture notes, collect assignments, host quizzes and provide feedback. Students can access materials on different devices when the system is available.",
+"ICT complements teaching and learning; it does not automatically replace a teacher or guarantee learning. Evaluate accessibility, accuracy and educational purpose."
+],
+"Internet and digital communication":[
+"Digital communication uses electronic technologies to exchange messages, files, audio, video and other information. It includes email, instant messaging, discussion platforms, social networks, video conferencing and collaborative workspaces.",
+"Digital communication can be synchronous, where participants interact at the same time, or asynchronous, where a response can occur later. Effective communication requires a suitable channel, clear language, respectful behaviour and awareness of privacy.",
+"Example: a live video lecture is synchronous, while an email sent to a lecturer is asynchronous. A shared document allows several students to contribute to one piece of work.",
+"Check recipients before sending, avoid sharing confidential information in public spaces and maintain a respectful digital record."
+],
+"Email and online research":[
+"Email is an electronic messaging service that sends messages and attachments between addresses using internet-based mail systems. A professional email normally includes a clear subject, appropriate greeting, concise body, closing and sender identification.",
+"Online research uses search engines, databases, library portals and authoritative websites to locate information. Search terms should reflect the research question, and results should be evaluated for authority, evidence, relevance and date.",
+"Example: to request a clarification from a lecturer, use a subject such as 'Question about COS 107 practical', explain the issue briefly and identify the relevant course or assignment. For research, prefer scholarly sources when the task requires academic evidence.",
+"Check the recipient, attachments and tone before sending. In online research, do not treat the first search result as the most reliable source."
+],
+"Digital literacy":[
+"Digital literacy is the ability to use digital devices, software, networks and information responsibly and effectively. It includes technical skills, information evaluation, online communication, content creation, privacy awareness and problem solving.",
+"A digitally literate student can manage files, use productivity software, search for reliable information, recognize suspicious content, communicate appropriately and protect accounts and personal information.",
+"Example: a student downloads a lecture file, checks its source, stores it in an organized folder, annotates it, backs it up and shares it with classmates using suitable permissions.",
+"Digital literacy is more than knowing how to operate an app. It includes judging information quality and understanding the consequences of online actions."
+],
+"Advanced physics introduction":[
+"Advanced physics extends introductory models to more complex systems and mathematical descriptions. It may involve electricity, magnetism, waves, optics or mechanics at a higher level, depending on the approved course outline.",
+"Before studying an advanced topic, revise the underlying quantities, units, vectors and governing laws. Identify assumptions and learn when a simplified model is valid.",
+"Example: circuit analysis uses charge, current, potential difference and resistance. These concepts build on the broader ideas of force, energy and measurement developed in introductory physics.",
+"PHY 103 is provisional in this study plan. Confirm the lecturer's actual topics and recommended text before treating this outline as the official syllabus."
+],
+"Review of mechanics and measurements":[
+"Mechanics studies motion, forces and the effects of forces on objects. Measurement provides numerical values for quantities such as displacement, velocity, acceleration, mass and force, with units and uncertainty.",
+"Revise vector resolution, Newton's laws, energy, momentum, equilibrium and rotational effects before tackling more complex applications. Check dimensions and use consistent SI units in equations.",
+"Example: a 2 kg body accelerating at 3 m s⁻² experiences a resultant force F = ma = 6 N. A free-body diagram helps identify which forces produce that resultant.",
+"State assumptions and uncertainty. Advanced problems often require combining several principles rather than selecting one formula immediately."
+],
+"Current voltage and resistance":[
+"Electric current is the rate of flow of electric charge: I = ΔQ/Δt. Potential difference (voltage) is energy transferred per unit charge. Resistance describes how strongly a component opposes current for a given voltage.",
+"The SI units are ampere (A), volt (V) and ohm (Ω). For an ohmic conductor at constant conditions, V = IR. Conventional current direction is defined as the direction positive charge would move, opposite to electron drift in a metal.",
+"Example: if 12 C of charge passes a point in 3 s, current is I = 12/3 = 4 A. If a 3 Ω resistor carries 4 A, its voltage drop is V = 4×3 = 12 V.",
+"Distinguish current, charge, voltage and resistance. Use a circuit diagram to identify the component and measurement points."
+],
+"Types and uses of word processors":[
+"A word processor is software designed to create, edit, format, save and print text documents. Word processors are used for letters, reports, assignments, minutes, forms, résumés and other documents that need structured text and page layout.",
+"Some word processors are desktop applications; others are browser-based or mobile applications. Common capabilities include spell checking, styles, page numbering, tables, images, references and export to PDF.",
+"Example: a student can prepare an assignment in Microsoft Word, apply heading styles, insert page numbers and save a PDF for submission.",
+"Choose a tool based on compatibility, collaboration needs and required features. Confirm the final file format requested by the lecturer."
+],
+"Microsoft Word":[
+"Microsoft Word is a word-processing application used to create and manage documents. Its interface commonly provides a document editing area and ribbon tabs for commands such as Home, Insert, Layout, References, Review and View.",
+"Common tasks include creating or opening a document, typing and editing text, applying styles, inserting tables and pictures, configuring page layout, checking spelling, adding references and exporting or printing.",
+"Practical example: create a blank document, enter an assignment title, apply a heading style, type the body, insert page numbers and save the file as a Word document before exporting a PDF.",
+"Interface labels can differ by version and device. Learn the function of each command rather than memorizing only its screen position."
+],
+"Creating documents":[
+"Creating a document means starting a new file and entering content in a structured form. Before typing, consider the document's purpose, audience, required format and any institutional instructions.",
+"In Word, a user can create a blank document or select a template. Enter content, organize it with headings and paragraphs, apply consistent formatting and save it with a meaningful file name.",
+"Practical example: create an assignment document, type the title and student details, add section headings and begin the introduction beneath the correct heading.",
+"Save early and save regularly. Use clear filenames and keep a separate copy before making major changes."
+],
+"Opening and saving":[
+"Opening a document loads an existing file so it can be read or edited. Saving writes the current document state to storage. Save As creates a new file or saves the document under another name, location or format.",
+"Common formats include DOCX for editable Word documents and PDF for a fixed-layout document intended for viewing or sharing. Cloud storage can support synchronization, but users should verify that the file has finished saving.",
+"Practical example: open an existing assignment, make corrections, use Save to update the file, then use Save As or Export to create a PDF copy for submission.",
+"Check the file location and extension. Avoid overwriting the only copy of an important document until the new version has been checked."
+],
+"Editing and deleting text":[
+"Editing changes existing document content. Text can be inserted, selected, replaced, moved or deleted. Careful editing improves accuracy, readability and organization.",
+"Selection can be performed with a mouse, touch or keyboard shortcuts. Backspace usually deletes characters before the cursor, while Delete removes characters after it or deletes selected content. Undo can reverse recent changes.",
+"Practical example: select a misspelled word, type the correct spelling and review the surrounding sentence to ensure the correction has not changed the intended meaning.",
+"Make sure the correct text is selected before deleting or replacing it. Use Undo promptly if an unintended change occurs."
+],
+"Copy cut and paste":[
+"Copy duplicates selected content while leaving the original in place. Cut removes selected content and places it on the clipboard. Paste inserts clipboard content at the current cursor location.",
+"These commands can move or reuse text, images and other document elements. Paste options may preserve source formatting, match destination formatting or paste as plain text.",
+"Practical example: select a paragraph and copy it to another section when the same text is needed twice. Cut and paste can move a paragraph without retyping it.",
+"Check formatting after pasting from another document or website. Pasted content may contain unwanted fonts, spacing or hidden formatting."
+],
+"Fonts sizes and colours":[
+"Font formatting controls the appearance of characters. Font family determines letter design, font size controls character height and font colour changes the displayed text colour. Bold, italic and underline add emphasis.",
+"Document typography should be consistent and readable. A common design uses a limited number of font families and clear size differences between title, headings and body text.",
+"Practical example: use a larger bold title, consistent heading styles and readable body text. Use colour sparingly to highlight important information rather than colouring every paragraph.",
+"Do not use decorative fonts or low-contrast colours in formal assignments. Follow any font and size requirements set by the lecturer."
+],
+"Paragraph formatting":[
+"Paragraph formatting controls the layout of a block of text. Common settings include alignment, indentation, spacing before and after, line spacing, borders and paragraph direction.",
+"Left alignment is common for body text. Centre alignment is often used for titles. Justified alignment spreads text across both margins. Indentation can distinguish paragraphs or create hanging indents for references.",
+"Practical example: select the body paragraphs, apply the required line spacing and paragraph spacing, then use a consistent first-line indent if the assignment instructions require it.",
+"Use paragraph settings rather than pressing the space bar repeatedly. Manual spaces can make alignment break when the document changes."
+],
+"Line spacing and alignment":[
+"Line spacing controls the vertical distance between lines in a paragraph. Alignment controls how text is positioned between the left and right margins.",
+"Common alignment choices are left, centre, right and justified. Line spacing may be single, 1.5, double or a custom value. Paragraph spacing adds space before or after a paragraph independently of line spacing.",
+"Practical example: if a lecturer requires 1.5 line spacing, select the body text and apply 1.5 spacing through the paragraph or line-spacing menu rather than inserting blank lines.",
+"Apply the required format consistently and inspect the document after changing spacing because page count and page breaks may change."
+],
+"Bullets and numbering":[
+"Bulleted lists present items where order is not essential. Numbered lists present steps or items where sequence or ranking matters. Multilevel lists show nested levels of related information.",
+"In Word, list commands automatically create markers and maintain indentation when items are added or removed. Numbering can be restarted or continued depending on document structure.",
+"Example: use a numbered list for the steps of a laboratory procedure and bullets for a set of equipment items.",
+"Use parallel wording and consistent punctuation. Avoid using manual hyphens and spaces to imitate lists because alignment can become inconsistent."
+],
+"Page numbering":[
+"Page numbering inserts an automatic field showing the current page number. It helps readers navigate multi-page documents and is commonly placed in the header or footer.",
+"Word can number pages using different formats and starting values. Section breaks and settings such as Different First Page can allow a title page without a visible number or a different numbering scheme for preliminary pages.",
+"Practical example: insert page numbers in the footer and choose a position such as bottom centre. Preview the first page and later pages to check the numbering.",
+"Do not type page numbers manually. Automatic fields update when pages are added, removed or rearranged."
+],
+"Pictures and shapes":[
+"Pictures and shapes add visual information to a document. Pictures can show photographs, diagrams or screenshots; shapes can create arrows, boxes, callouts and simple illustrations.",
+"Images can be positioned inline with text or with text wrapping. Size, crop, alignment and alternative text affect the document's layout and accessibility.",
+"Practical example: insert a labelled diagram into a biology assignment, add a caption and ensure the text remains readable around the image.",
+"Use images you have permission to use and cite them when required. Avoid stretching images out of proportion or placing text where it becomes difficult to read."
+],
+"Printing and PDF export":[
+"Printing produces a physical copy of a document. PDF export creates a portable document format copy that usually preserves layout across different devices and software.",
+"Before printing or exporting, check page size, margins, orientation, page breaks, headers, footers, images and spelling. Use print preview to inspect what will appear on each page.",
+"Practical example: save the editable DOCX file, export or save a copy as PDF, open the PDF and verify the page count, layout and readability before submitting it.",
+"Exporting a PDF does not guarantee that every layout issue is fixed. Always inspect the exported file rather than assuming it matches the editing view."
+],
+"Formal letter practical":[
+"A formal letter practical tests the ability to create a document that follows an accepted official layout and communicates a purpose clearly. The content should be respectful, concise and arranged in logical paragraphs.",
+"Include the sender's address, date, recipient's address, appropriate salutation, subject where suitable, body, complimentary close and signature. Use consistent alignment, spacing and readable typography.",
+"Practical task: prepare a letter to a university office requesting a document. State the request in the opening paragraph, provide relevant supporting details and close courteously.",
+"Check names, dates, addresses and grammar carefully. A well-formatted letter still needs accurate content and a clear request."
+],
+"Formatted assignment":[
+"A formatted assignment is a document whose content and layout meet the academic instructions. Formatting may include a title page, headings, font and size rules, line spacing, margins, page numbers, tables, figures and references.",
+"Use styles to structure headings, keep body text consistent and apply the specified citation method. Insert page breaks where appropriate and ensure tables and images are labelled.",
+"Practical task: create an assignment with a title page, introduction, numbered sections, conclusion and references. Use Heading 1 and Heading 2 styles to create a clear hierarchy.",
+"Before submission, check the lecturer's exact requirements, proofread the content, inspect page breaks and save both the editable file and any required PDF version."
+],
+"Create a table":[
+"Creating a table means inserting a grid of rows and columns to organize information. Each cell can contain text, numbers or other content. Tables are useful when readers need to compare related values across categories.",
+"Choose the required number of rows and columns, enter headings, populate the cells and adjust column widths. Table design tools can control borders, shading, alignment and repeated header rows.",
+"Practical task: create a course-results table with columns for course code, course title, credit unit and score. Make the first row a clear heading row.",
+"Keep headings descriptive and avoid unnecessary merged cells. Check that the table fits the page and remains readable when printed."
+],
+"Insert pictures and page numbers":[
+"Inserting pictures places visual material in a document, while page-number fields identify each page automatically. These features improve presentation and navigation when used consistently.",
+"Use the Insert tab or equivalent command to select a picture from an allowed source. Choose a suitable wrapping option and size. Insert page numbers in the header or footer and select the preferred position.",
+"Practical task: insert a relevant diagram below a section heading, add a caption, then place automatic page numbers at the bottom of the document.",
+"Verify that pictures do not cover text and that page numbers appear consistently. Update fields and inspect the exported PDF."
+],
+"Save as PDF":[
+"Saving as PDF converts a document into a portable format designed to preserve layout and make viewing or sharing easier. A PDF generally prevents ordinary editing from being as direct as editing a DOCX file, although specialized tools can modify PDFs.",
+"Before saving, confirm the document is complete, choose the correct page range and output location, and select the appropriate quality or accessibility options if available. Keep the editable source document.",
+"Practical example: in Word, use Save As or Export, select PDF, choose the destination and save. Open the resulting PDF to verify text, images and page breaks.",
+"Do not delete the original editable file after exporting. A PDF is often the submission copy, while the DOCX remains useful for later corrections."
+]
+});
 let data=exact[t];
 if(!data){let subject=c.code+" "+c.name;data=[
 t+" is a topic within "+subject+". Begin by stating its accepted meaning in your own words, then identify the important terms and the main ideas that make the topic distinct.",
