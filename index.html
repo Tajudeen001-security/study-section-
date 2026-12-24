@@ -682,6 +682,458 @@ Object.assign(exact,{
 "Use a histogram or other plot to inspect shape and report the direction of the tail. Do not decide skewness from one observation alone."
 ]
 });
+Object.assign(exact,{
+"Physical quantities and measurements":[
+"A physical quantity is a property that can be measured and expressed as a number together with a unit. Examples include length, mass, time, temperature, electric current and force. Measurements allow observations to be compared and used in calculations.",
+"A measurement is made by comparing an unknown quantity with an agreed standard. Every reading has a value and a unit, and every instrument has a limited resolution. Measurements should be recorded with appropriate precision and significant figures.",
+"Example: if a ruler shows a length of 12.4 cm, the numerical value is 12.4 and the unit is centimetre. In SI units this is 0.124 m because 1 cm = 0.01 m.",
+"Always include units in working and in the final answer. A number without a unit may be incomplete, and a unit conversion error can change a physics result by a large factor."
+],
+"Fundamental and derived quantities":[
+"Fundamental quantities are independent physical quantities chosen as the base of a measurement system. In the SI system, the seven base quantities are length, mass, time, electric current, thermodynamic temperature, amount of substance and luminous intensity.",
+"Derived quantities are formed by mathematical combinations of base quantities. For example, area is length squared, speed is length divided by time, and force is mass multiplied by acceleration.",
+"Example: speed = distance/time, so its SI unit is metre per second (m s⁻¹). Force = mass × acceleration, so its SI unit is kg m s⁻², called the newton (N).",
+"Do not confuse a base quantity with a derived quantity. Learn both the quantity and how its unit is constructed from base SI units."
+],
+"SI units":[
+"The International System of Units (SI) is the internationally agreed system used to express physical measurements. Consistent units allow scientists and engineers in different places to compare results and use equations without ambiguity.",
+"The seven SI base units are metre (m), kilogram (kg), second (s), ampere (A), kelvin (K), mole (mol) and candela (cd). Derived units include newton (N), joule (J), watt (W), pascal (Pa) and coulomb (C).",
+"Example: 72 km h⁻¹ converts to metres per second by multiplying by 1000/3600, giving 20 m s⁻¹. Convert units before substituting into equations when the equation expects SI units.",
+"Write unit symbols correctly: symbols are not normally pluralized and are case-sensitive. For example, m is metre, while M may represent a different prefix or quantity."
+],
+"Dimensions and dimensional analysis":[
+"Dimensions describe the physical nature of a quantity in terms of base dimensions such as mass [M], length [L] and time [T]. They are different from units: dimensions describe the kind of quantity, while units specify a chosen measurement standard.",
+"Dimensional analysis checks whether an equation is dimensionally consistent. The dimensions on both sides of a valid physical equation must match. It can also help derive relationships, though it cannot determine every numerical constant or prove a formula completely.",
+"Example: velocity has dimension [L][T]⁻¹. Acceleration has [L][T]⁻². Force = mass × acceleration therefore has dimension [M][L][T]⁻².",
+"If the left side of a proposed equation has dimensions of length but the right side has dimensions of time, the equation cannot be physically correct as written. Check powers and units carefully."
+],
+"Vector addition and subtraction":[
+"Vectors have magnitude and direction, so they must be combined using direction-aware methods. A vector can be represented by an arrow whose length indicates magnitude and whose orientation indicates direction.",
+"For vectors along the same straight line, choose a positive direction and assign signs. For perpendicular components, use Pythagoras to calculate the resultant magnitude and trigonometry to determine its direction. For general vectors, resolve each vector into components and add corresponding components.",
+"Example: a displacement of 8 m east followed by 3 m west gives a resultant of 5 m east. If perpendicular components are 3 m east and 4 m north, the resultant magnitude is √(3² + 4²) = 5 m.",
+"Draw a clear vector diagram and define your positive direction before calculating. Do not add magnitudes directly when directions differ."
+],
+"Distance and displacement":[
+"Distance is the total length of the path travelled and is a scalar quantity. Displacement is the change in position from the starting point to the final point and is a vector quantity with direction.",
+"Distance is always non-negative and depends on the route. Displacement depends only on the initial and final positions. The magnitude of displacement can never exceed the distance travelled along the route.",
+"Example: a person walks 5 m east and then 2 m west. The distance travelled is 7 m, but the displacement is 3 m east.",
+"Do not use distance and displacement interchangeably. A person who completes a full lap may have travelled a positive distance but have zero displacement if they return to the starting point."
+],
+"Speed and velocity":[
+"Speed is the rate at which distance is travelled and is a scalar. Average speed equals total distance divided by total time. Velocity is the rate of change of displacement and includes direction.",
+"Average velocity equals total displacement divided by total time. Instantaneous speed or velocity describes the motion at a particular instant. An object's speed may remain constant while its velocity changes if its direction changes.",
+"Example: a runner covers 100 m in 20 s, so average speed is 100/20 = 5 m s⁻¹. If the runner returns to the starting point, total displacement is zero and average velocity over the complete journey is zero.",
+"Read whether a question asks for distance or displacement and speed or velocity. Include direction for a vector answer."
+],
+"Acceleration":[
+"Acceleration is the rate of change of velocity with time. It is a vector quantity because velocity has direction. Acceleration can occur when an object speeds up, slows down or changes direction.",
+"For constant acceleration, a = (v − u)/t, where u is initial velocity, v is final velocity and t is elapsed time. The SI unit is metre per second squared (m s⁻²).",
+"Example: a car's velocity increases from 4 m s⁻¹ to 16 m s⁻¹ in 3 s. Its average acceleration is (16 − 4)/3 = 4 m s⁻².",
+"A negative acceleration does not always mean an object is slowing down; its effect depends on the direction of velocity. Define the positive direction before interpreting signs."
+],
+"Linear motion equations":[
+"For motion in a straight line with constant acceleration, a set of kinematic equations relates displacement s, initial velocity u, final velocity v, acceleration a and time t. Common equations are v = u + at, s = ut + ½at², v² = u² + 2as and s = ½(u + v)t.",
+"These equations assume constant acceleration and consistent sign conventions. Choose an equation that includes the known values and the unknown being sought; do not apply them when acceleration changes unless an appropriate method is used.",
+"Worked example: a body starts from rest (u = 0) and accelerates at 2 m s⁻² for 5 s. Its final velocity is v = 0 + 2×5 = 10 m s⁻¹. Its displacement is s = 0×5 + ½×2×5² = 25 m.",
+"Write down known values with units, choose the equation, substitute carefully and state the result with a unit. Check that the assumed acceleration is constant."
+],
+"Motion under gravity":[
+"Near the Earth's surface, an object in free fall accelerates downward due to gravity. Ignoring air resistance, the acceleration has approximately constant magnitude g, about 9.8 m s⁻², directed toward the Earth's centre.",
+"The constant-acceleration equations can be used by choosing upward or downward as the positive direction and assigning the sign of g consistently. At the highest point of a vertical throw, instantaneous vertical velocity is zero, but gravitational acceleration is still acting downward.",
+"Example: an object released from rest falls for 2 s in the ideal model. Its downward speed is v = gt = 9.8×2 = 19.6 m s⁻¹, and its fall distance is s = ½gt² = 19.6 m.",
+"Distinguish free fall from motion with significant air resistance. State the chosen direction and do not set acceleration to zero at the top of a vertical throw."
+],
+"Force and friction":[
+"Force is an interaction that can change an object's motion or deform it. The SI unit is the newton. The resultant force is the vector sum of all forces acting on the object and determines its acceleration through Newton's second law.",
+"Friction is a contact force that opposes relative motion or the tendency of relative motion between surfaces. Static friction adjusts up to a limiting value; kinetic friction acts when surfaces slide. In simple models, friction depends on the normal reaction and a coefficient of friction.",
+"Example: if a 5 kg trolley experiences a resultant horizontal force of 10 N, its acceleration is a = F/m = 10/5 = 2 m s⁻². If friction opposes the push, subtract the friction force before calculating the resultant.",
+"Draw a free-body diagram and label every force. Do not include friction automatically with the same value in every problem; its value depends on the contact conditions."
+],
+"Circular motion":[
+"Circular motion occurs when an object follows a circular path. Even if its speed is constant, its velocity changes because its direction continually changes. Therefore, the object has centripetal acceleration directed toward the centre of the circle.",
+"For uniform circular motion, centripetal acceleration is a = v²/r and centripetal force is F = mv²/r, where v is speed, r is radius and m is mass. The force is supplied by an actual interaction such as tension, friction or gravity.",
+"Example: a 2 kg object moves at 4 m s⁻¹ in a circle of radius 2 m. Its centripetal acceleration is 4²/2 = 8 m s⁻² and the required centripetal force is 2×8 = 16 N.",
+"Centripetal force is not an extra mysterious force; it is the name for the net inward force. Identify which physical force provides it in the situation."
+],
+"Work energy and power":[
+"Work is done by a force when it causes displacement. For a constant force in the direction of displacement, W = F s; more generally W = F s cos θ, where θ is the angle between force and displacement. Work is measured in joules.",
+"Kinetic energy is energy of motion, KE = ½mv². Gravitational potential energy near the Earth's surface is GPE = mgh. Power is the rate of doing work or transferring energy, P = W/t, measured in watts.",
+"Example: lifting a 5 kg object through 2 m increases its gravitational potential energy by approximately mgh = 5×9.8×2 = 98 J. If this takes 4 s, the average power is 98/4 = 24.5 W.",
+"Work can be positive, negative or zero depending on the angle between force and displacement. Keep energy units and power units distinct."
+],
+"Momentum and impulse":[
+"Linear momentum is the product of mass and velocity: p = mv. It is a vector quantity and its SI unit is kg m s⁻¹. Impulse is the change in momentum and, for a constant force, equals force multiplied by the time interval.",
+"The impulse-momentum principle states that the net impulse on an object equals its change in momentum. For an isolated system with no net external force, total momentum is conserved.",
+"Example: a 0.5 kg ball changes velocity from 2 m s⁻¹ east to 4 m s⁻¹ east. Its change in momentum is 0.5(4 − 2) = 1 kg m s⁻¹ east. If this occurs over 0.2 s, the average net force is 1/0.2 = 5 N east.",
+"Account for direction using signs or vector notation. A longer impact time for the same momentum change reduces the average force, which helps explain safety features such as cushioning."
+],
+"Centre of mass and equilibrium":[
+"The centre of mass is the position at which the mass of a body or system can be treated as concentrated for describing its translational motion. For a balanced rigid body, the location of its centre of gravity is closely related to the centre of mass in a uniform gravitational field.",
+"Mechanical equilibrium requires the resultant force to be zero and, for rotational equilibrium, the resultant torque to be zero. Torque (moment) is the turning effect of a force and depends on the force and perpendicular distance from the pivot.",
+"Example: a uniform metre rule supported at its 50 cm mark balances under its own weight because its centre of mass is at the midpoint. If additional weights are placed, clockwise and anticlockwise moments must balance.",
+"Draw the pivot, forces and perpendicular lever arms. A body can have zero net force yet rotate if the net torque is not zero."
+],
+"Simple harmonic motion":[
+"Simple harmonic motion (SHM) is periodic motion in which the restoring acceleration is proportional to the displacement from equilibrium and directed toward the equilibrium position. It can be expressed as a = −ω²x.",
+"Displacement varies sinusoidally with time. The angular frequency ω relates to frequency f and period T by ω = 2πf = 2π/T. For an ideal mass-spring system, T = 2π√(m/k); for a simple pendulum at small angles, T = 2π√(L/g).",
+"Example: a pendulum of length 1 m has approximate period T = 2π√(1/9.8), about 2.01 s for small oscillations.",
+"The pendulum formula assumes small angular displacement and suitable conditions. Identify amplitude, period, frequency and equilibrium position correctly."
+],
+"Hooke law experiment":[
+"Hooke's law states that, within the elastic limit, extension of a spring is directly proportional to the applied force. It is commonly written F = kx, where k is the spring constant and x is the extension from the natural length.",
+"In the experiment, measure the spring's original length, add known loads gradually, record the new length and calculate extension. Plot force against extension. A straight line through the origin supports proportional behaviour; its gradient is the spring constant under that plotting choice.",
+"Example: if a force of 2 N produces an extension of 0.04 m, k = F/x = 2/0.04 = 50 N m⁻¹.",
+"Do not exceed the elastic limit. Remove loads carefully and record units, zero reading and repeated measurements to improve reliability."
+],
+"Laboratory rules and safety":[
+"Laboratory safety protects students, staff, equipment and the environment. Before an experiment, read the procedure, identify hazards, locate emergency equipment and understand the correct method for handling materials and instruments.",
+"Common rules include following the lecturer's instructions, wearing required protective equipment, keeping the work area tidy, not eating or drinking, handling glassware carefully, reporting spills or breakages and disposing of materials as directed.",
+"Practical example: before using an electrical setup, inspect leads for damage, keep liquids away from energized equipment, use the specified supply and switch off the source before changing connections.",
+"Never improvise with unknown chemicals or damaged equipment. Report an incident immediately and follow the laboratory's safety procedure."
+],
+"Accuracy and precision":[
+"Accuracy describes how close a measured result is to an accepted or true value. Precision describes how close repeated measurements are to one another. A set of readings can be precise but inaccurate if a systematic error affects every reading.",
+"Accuracy is influenced by calibration, zero error and measurement technique. Precision is influenced by instrument resolution and random variation. Repeated readings help evaluate precision but do not alone prove accuracy.",
+"Example: repeated measurements of 10.1, 10.1 and 10.2 cm are closely grouped. If the accepted value is 9.0 cm, they are precise but not accurate.",
+"Use the words correctly in reports. A result should be compared with an accepted value when discussing accuracy and with repeated readings when discussing precision."
+],
+"Significant figures":[
+"Significant figures are the meaningful digits used to express the precision of a measured or calculated quantity. Non-zero digits are significant; zeros between non-zero digits are significant; leading zeros are not significant; trailing zeros after a decimal point are significant.",
+"When multiplying or dividing measured quantities, the final result is usually rounded to the same number of significant figures as the least precise input. For addition and subtraction, decimal-place rules are normally applied instead.",
+"Example: 2.4 × 3.16 = 7.584. Since 2.4 has two significant figures, the result is reported as 7.6 to two significant figures.",
+"Keep extra digits during intermediate calculations and round only at the end. Do not confuse decimal places with significant figures."
+],
+"Experimental graphs":[
+"An experimental graph shows the relationship between measured variables. The independent variable is usually placed on the horizontal axis and the dependent variable on the vertical axis. Points are plotted using a suitable scale and clear labels with units.",
+"A best-fit line or curve summarizes the trend. The gradient of a straight line is change in vertical quantity divided by change in horizontal quantity. The intercept shows the predicted vertical value when the horizontal variable is zero.",
+"Example: if a straight line on a force-extension graph passes through (0.02 m, 1 N) and (0.06 m, 3 N), its gradient is (3 − 1)/(0.06 − 0.02) = 50 N m⁻¹.",
+"Use a large graph area, sensible equal intervals and correctly labelled axes. Do not force a straight line through every point if the measurements show scatter."
+],
+"Simple pendulum":[
+"A simple pendulum consists ideally of a small bob suspended from a fixed point by a light, inextensible string. When displaced slightly and released, it oscillates under gravity.",
+"For small angular displacements, the period is approximately T = 2π√(L/g), where L is the pendulum length measured from the suspension point to the bob's centre and g is gravitational acceleration. Period is the time for one complete oscillation.",
+"To determine g, measure L and the time t for several oscillations. Calculate T = t/N, then use g = 4π²L/T². Repeating timings reduces reaction-time uncertainty.",
+"Keep the amplitude small, measure the correct effective length and time many oscillations rather than only one. State assumptions and sources of error in the report."
+],
+"Levels of biological organization":[
+"Biological organization describes how living systems are arranged from smaller structures to larger systems. Common levels include molecules, organelles, cells, tissues, organs, organ systems, organisms, populations, communities, ecosystems and the biosphere.",
+"Each level has properties that emerge from the interactions of its parts. Cells form tissues, tissues form organs, and organs cooperate in organ systems. At ecological levels, organisms interact with each other and with the non-living environment.",
+"Example: muscle cells form muscle tissue; muscle tissue contributes to the heart; the heart forms part of the circulatory system; the system functions within an individual organism.",
+"Be able to arrange the levels in order and give an example at each level. Do not confuse a population, which is one species in an area, with a community of different species."
+],
+"Characteristics of living things":[
+"Living organisms share properties that distinguish life from non-living matter. Common characteristics include cellular organization, metabolism, growth, reproduction, response to stimuli, homeostasis and the ability of populations to adapt over generations.",
+"Metabolism includes the chemical reactions that build and break down molecules. Homeostasis maintains relatively stable internal conditions. Growth involves an increase in size or cell number, while development includes changes in form and function.",
+"Example: a plant grows, carries out photosynthesis and respiration, responds to light, regulates water loss and reproduces by producing seeds or other reproductive structures.",
+"No single visible feature always proves that something is alive. Use a combination of biological characteristics and understand that individual organisms may not perform every activity at every moment."
+],
+"Animal diversity and classification":[
+"Biological classification groups organisms according to shared characteristics and evolutionary relationships. Animals are multicellular eukaryotes that obtain nutrients by consuming organic material and generally have specialized tissues.",
+"Introductory classification often distinguishes invertebrates, which lack a vertebral column, from vertebrates, which possess one. Major vertebrate groups commonly studied include fishes, amphibians, reptiles, birds and mammals; invertebrate groups include arthropods, molluscs, annelids and others.",
+"Example: insects are arthropods with a segmented body, jointed appendages and an external skeleton. Mammals are vertebrates characterized by hair and mammary glands.",
+"Classify organisms using defining traits rather than habitat alone. An animal living in water is not necessarily a fish; classification depends on its anatomy and evolutionary group."
+],
+"Plant diversity and classification":[
+"Plants are multicellular eukaryotic organisms that generally have cellulose cell walls and carry out photosynthesis using chlorophyll in chloroplasts. Plant diversity includes groups with different reproductive structures and degrees of vascular development.",
+"Introductory groupings commonly include bryophytes, pteridophytes, gymnosperms and angiosperms. Bryophytes lack true vascular tissue; pteridophytes have vascular tissue but reproduce by spores; gymnosperms produce exposed seeds; angiosperms produce flowers and seeds enclosed in fruits.",
+"Example: moss is a bryophyte, a fern is a pteridophyte, a pine is a gymnosperm, and a mango tree is an angiosperm.",
+"Compare groups by vascular tissue, seed production, flowers and spores. Do not describe every plant as producing flowers or seeds."
+],
+"Biological macromolecules":[
+"Biological macromolecules are large molecules essential to cell structure and function. Major groups include carbohydrates, lipids, proteins and nucleic acids. They provide energy, form membranes and structures, catalyze reactions and store genetic information.",
+"Carbohydrates contain sugars and include starch, glycogen and cellulose. Lipids include fats, oils and phospholipids. Proteins are polymers of amino acids. Nucleic acids such as DNA and RNA are polymers of nucleotides.",
+"Example: starch stores energy in plants, phospholipids form much of the cell membrane, enzymes are proteins that speed up reactions, and DNA stores hereditary information.",
+"Learn each group's building blocks, major functions and examples. Avoid saying all macromolecules are used mainly for energy; their roles are different."
+],
+"Ecology":[
+"Ecology is the study of relationships among organisms and between organisms and their physical environment. It considers individuals, populations, communities, ecosystems and larger ecological systems.",
+"Abiotic factors include light, temperature, water, soil and pH. Biotic factors include competition, predation, parasitism, mutualism and other interactions. Energy flows through food chains and food webs, while nutrients are recycled through ecosystems.",
+"Example: in a grassland food chain, grass may be eaten by a grasshopper, which may be eaten by a frog, which may be eaten by a snake. Decomposers break down dead material and return nutrients to the environment.",
+"Distinguish energy flow from nutrient cycling. Energy enters mainly through photosynthesis and is lost as heat at each transfer, whereas matter is reused through biogeochemical cycles."
+],
+"Microscope use":[
+"A microscope is an instrument used to magnify objects too small to be seen clearly with the unaided eye. A compound light microscope uses objective lenses and an eyepiece to produce a magnified image of a specimen.",
+"Total magnification is calculated by multiplying eyepiece magnification by objective magnification. Begin with a low-power objective, secure the slide, adjust illumination and focus carefully before changing to higher power.",
+"Example: a 10× eyepiece with a 40× objective gives total magnification of 10 × 40 = 400×.",
+"Use the coarse focus only at low power on many standard microscopes and use fine focus at higher power. Handle slides and lenses carefully and clean lenses with approved lens paper."
+],
+"Cell organelles and functions":[
+"Organelles are specialized structures inside cells that perform particular functions. In eukaryotic cells, the nucleus contains most genetic material, mitochondria carry out much aerobic respiration, ribosomes make proteins, and the endoplasmic reticulum and Golgi apparatus help process and transport materials.",
+"Lysosomes contain enzymes for intracellular digestion in many animal cells. Chloroplasts carry out photosynthesis in plants and algae. Vacuoles store materials; plant cells commonly have a large central vacuole that helps maintain turgor.",
+"Example: a protein for secretion may be assembled at ribosomes associated with rough endoplasmic reticulum, modified in the Golgi apparatus and transported in vesicles to the cell membrane.",
+"Do not assign one organelle every function. Learn each structure's main role and how organelles cooperate in a cell."
+],
+"Mitosis":[
+"Mitosis is a type of nuclear division that produces two daughter nuclei with the same chromosome number as the parent nucleus, assuming normal chromosome replication and division. It supports growth, tissue repair and asexual reproduction in many organisms.",
+"The main stages are prophase, metaphase, anaphase and telophase, followed by or associated with cytokinesis. Chromosomes condense, align at the cell equator, sister chromatids separate and new nuclei form.",
+"Example: a diploid body cell with 46 chromosomes produces two daughter cells that each have 46 chromosomes after normal mitosis and cytokinesis.",
+"Mitosis is not the same as meiosis. Mitosis normally produces two genetically similar daughter cells, whereas meiosis involves two divisions and reduces chromosome number to form haploid cells."
+],
+"Meiosis and gametogenesis":[
+"Meiosis is a specialized type of cell division that reduces chromosome number by half and produces haploid cells. It is important for sexual reproduction because fertilization combines genetic material from two gametes.",
+"Meiosis consists of two divisions. Homologous chromosomes pair and may exchange segments during prophase I; homologous chromosomes separate in meiosis I; sister chromatids separate in meiosis II. The result is usually four haploid cells.",
+"Gametogenesis is the process of producing gametes. In animals, spermatogenesis produces sperm cells in the testes, while oogenesis produces egg cells in the ovaries; details differ between the two processes.",
+"Do not say meiosis simply produces two identical cells. Crossing over and independent assortment contribute to genetic variation, and the chromosome number is reduced."
+],
+"Inheritance and characters":[
+"Inheritance is the transmission of genetic information from parents to offspring. A character is a heritable feature, while a trait is a particular form of that character. Genes are DNA sequences that contribute to biological characteristics.",
+"Different versions of a gene are called alleles. In simple Mendelian examples, dominant and recessive alleles describe patterns of expression in a heterozygote. Genotype refers to genetic constitution at a locus, while phenotype refers to observable characteristics resulting from genes and environment.",
+"Example: if T represents a dominant allele for a hypothetical trait and t a recessive allele, a Tt individual shows the dominant phenotype under a simple complete-dominance model. A cross Tt × Tt gives genotypes TT, Tt, Tt and tt.",
+"Do not assume every human or biological trait follows simple dominant-recessive inheritance. Many traits are influenced by multiple genes and environmental conditions."
+],
+"Cell membrane and transport":[
+"The cell membrane is a selectively permeable boundary that separates the cell from its environment and helps regulate exchange of substances. It is mainly a phospholipid bilayer containing proteins, cholesterol in many membranes and carbohydrate groups.",
+"Passive transport moves substances down a concentration or electrochemical gradient without direct energy input. It includes simple diffusion, facilitated diffusion and osmosis. Active transport moves substances against a gradient using energy, directly or indirectly.",
+"Example: oxygen can diffuse across a membrane from a region of higher concentration to lower concentration. Water movement across a selectively permeable membrane is osmosis. A protein pump may use ATP to move ions against their gradient.",
+"Distinguish diffusion from osmosis and active transport. Always identify the direction of the gradient and whether energy is required."
+],
+"DNA genes and chromosomes":[
+"DNA (deoxyribonucleic acid) is a molecule that stores hereditary information. It is built from nucleotides containing a sugar, phosphate group and nitrogenous base. In the usual double helix, adenine pairs with thymine and cytosine pairs with guanine.",
+"A gene is a DNA sequence that contributes to a functional product, commonly a protein or functional RNA. A chromosome is a long DNA molecule packaged with proteins. In eukaryotes, chromosomes are found mainly in the nucleus.",
+"Example: during DNA replication, each original strand acts as a template for a new complementary strand. This allows genetic information to be copied before cell division.",
+"Do not use DNA, gene and chromosome as interchangeable terms. A gene is a segment of DNA; a chromosome contains many genes and other DNA regions."
+],
+"Matter and classification":[
+"Matter is anything that has mass and occupies space. It can be classified by physical state and by composition. Common states include solid, liquid and gas; more advanced study also includes plasma and other states.",
+"By composition, matter is classified as pure substances or mixtures. A pure substance has a definite composition and may be an element or a compound. A mixture contains two or more substances physically combined and can often be separated by physical methods.",
+"Example: pure copper is an element, pure water is a compound, and salt water is a mixture because salt and water are combined without forming one new pure compound.",
+"Do not confuse a compound with a mixture. A compound has a fixed chemical composition and chemical bonds between its elements; mixture proportions can vary."
+],
+"Physical and chemical properties":[
+"A physical property can be observed or measured without changing the chemical identity of a substance. Examples include colour, density, melting point, boiling point and electrical conductivity.",
+"A chemical property describes the ability of a substance to undergo a chemical change and form new substances. Examples include flammability, tendency to oxidize, acidity and reactivity with water or acids.",
+"Example: melting ice is a physical change because solid water becomes liquid water and remains H₂O. Rusting iron is a chemical change because iron reacts with oxygen and moisture to form iron oxides.",
+"Ask whether the chemical identity has changed. A change in state or shape is usually physical; formation of a new substance indicates chemical change."
+],
+"Elements compounds and mixtures":[
+"An element is a pure substance made of atoms with the same proton number and cannot be broken down into simpler substances by ordinary chemical reactions. A compound contains two or more elements chemically combined in a fixed ratio. A mixture contains substances physically combined in variable proportions.",
+"Compounds have properties that can differ greatly from the elements that form them. Mixtures retain the identities of their components and can often be separated by physical techniques such as filtration, distillation or chromatography.",
+"Example: oxygen is an element, water (H₂O) is a compound, and air is a mixture of gases. Water always contains hydrogen and oxygen in a fixed atomic ratio, while the proportions of gases in a mixture can vary.",
+"Use composition and method of separation to distinguish the three. Chemical decomposition is needed to break a compound into its elements; physical separation can separate mixture components."
+],
+"Electronic configuration":[
+"Electronic configuration describes how electrons are distributed among shells, subshells and orbitals in an atom or ion. The arrangement is governed by principles including the Aufbau principle, Pauli exclusion principle and Hund's rule.",
+"Electrons occupy orbitals in increasing energy order, subject to the allowed capacity of each orbital. An s subshell holds up to 2 electrons, p up to 6, d up to 10 and f up to 14. The outer electrons often play a major role in chemical behaviour.",
+"Example: a neutral sodium atom has 11 electrons and the shell arrangement 2,8,1. Its subshell configuration is 1s² 2s² 2p⁶ 3s¹.",
+"Count electrons carefully, especially for ions. A positive ion has lost electrons and a negative ion has gained electrons compared with the neutral atom."
+],
+"Periodic table":[
+"The periodic table arranges chemical elements by increasing atomic number. Its rows are called periods and its columns are called groups. Elements in the same group often have similar chemical properties because they have related outer-electron configurations.",
+"Elements are broadly categorized as metals, non-metals and metalloids. The periodic table also organizes blocks according to the type of subshell being filled: s, p, d and f blocks.",
+"Example: sodium and potassium are in Group 1 and both are reactive alkali metals. Chlorine and bromine are in Group 17 and are halogens.",
+"Use atomic number, group and period rather than atomic mass to identify the modern table's order. Similarities within a group are useful but do not mean every member behaves identically."
+],
+"Periodic trends":[
+"Periodic trends are regular changes in properties of elements across periods and down groups. Important trends include atomic radius, ionization energy, electron affinity and electronegativity.",
+"Across a period, effective nuclear attraction generally increases while electrons are added to the same principal shell, so atomic radius tends to decrease. Down a group, additional electron shells generally increase atomic size and shielding.",
+"Example: atomic radius generally decreases from sodium toward chlorine across Period 3, while the first ionization energy tends to increase, with some small exceptions due to subshell structure and electron pairing.",
+"Explain trends using nuclear charge, shielding and distance from the nucleus. Avoid memorizing an arrow without being able to give the physical reason."
+],
+"Chemical formulae":[
+"A chemical formula uses element symbols and subscripts to show the types and relative numbers of atoms or ions in a substance. Formulae communicate composition and are essential for writing and balancing chemical equations.",
+"For ionic compounds, the total positive and negative charges must balance to give an electrically neutral formula unit. For molecular compounds, subscripts show the number of atoms in a molecule. Parentheses can group a polyatomic ion when more than one is present.",
+"Example: magnesium forms Mg²⁺ and chloride forms Cl⁻, so two chloride ions are needed to balance one magnesium ion, giving MgCl₂. Calcium nitrate is Ca(NO₃)₂ because two nitrate ions balance Ca²⁺.",
+"Do not change subscripts to balance a chemical equation. The formula defines the substance; balance equations by changing coefficients in front of formulae."
+],
+"Stoichiometry":[
+"Stoichiometry uses a balanced chemical equation to calculate the quantitative relationships among reactants and products. The coefficients in a balanced equation give mole ratios, not direct mass ratios.",
+"A typical calculation converts given mass to moles using n = m/M, applies the coefficient ratio from the balanced equation, then converts the required amount back into mass or another requested unit. A limiting reactant is the reactant that is consumed first and limits the amount of product formed.",
+"Worked example: 2H₂ + O₂ → 2H₂O. The mole ratio of H₂ to H₂O is 2:2, or 1:1. Therefore 3 mol of H₂ can produce 3 mol H₂O if sufficient oxygen is present.",
+"Always balance the equation first and identify the limiting reagent when more than one reactant quantity is supplied. Check units at every conversion."
+],
+"Gas laws":[
+"Gas laws describe relationships among pressure, volume, temperature and amount of gas. They apply to a specified quantity of gas under conditions where the model assumptions are suitable.",
+"Boyle's law states that pressure is inversely proportional to volume at constant temperature and amount: P₁V₁ = P₂V₂. Charles's law states that volume is proportional to absolute temperature at constant pressure: V₁/T₁ = V₂/T₂. Temperature must be in kelvin.",
+"Example: if a gas at constant temperature changes from 2 L at 100 kPa to 1 L, Boyle's law gives P₂ = (100×2)/1 = 200 kPa.",
+"Use absolute temperature, maintain consistent units and identify what is held constant. Do not use Celsius directly in gas-law ratios."
+],
+"Ideal gas equation":[
+"The ideal gas equation combines the simple gas laws into PV = nRT, where P is absolute pressure, V is volume, n is amount in moles, R is the gas constant and T is absolute temperature in kelvin.",
+"The equation models gas particles as having negligible volume and no intermolecular attractions, with perfectly elastic collisions. Real gases behave more ideally at relatively low pressure and high temperature, although the exact conditions depend on the gas.",
+"Example: one mole of an ideal gas at 300 K and 100 kPa has V = nRT/P. Using R = 8.314 kPa L mol⁻¹ K⁻¹ gives V ≈ 24.94 L.",
+"Check that the units of R match pressure and volume units. Convert Celsius to kelvin by adding 273.15."
+],
+"Concentration and molarity":[
+"Concentration expresses how much solute is present in a specified amount of solution or solvent. Molarity, also called amount concentration, is moles of solute per litre of solution: C = n/V.",
+"To calculate molarity, first convert the solute mass to moles using molar mass, then divide by the final solution volume in litres. Dilution of a fixed amount of solute can be calculated using C₁V₁ = C₂V₂ under the usual assumptions.",
+"Worked example: 0.5 mol of solute dissolved to make 2.0 L of solution has concentration 0.5/2.0 = 0.25 mol L⁻¹.",
+"Use the total solution volume, not simply the volume of solvent added. Convert millilitres to litres before using a mol L⁻¹ formula."
+],
+"Acids bases and salts":[
+"An acid is commonly described in introductory chemistry as a substance that produces hydrogen ions in aqueous solution; the Brønsted-Lowry definition describes an acid as a proton donor. A base accepts protons; soluble bases that produce hydroxide ions in water are called alkalis.",
+"Salts are ionic compounds formed when acidic hydrogen is replaced by metal or ammonium ions, often during acid-base reactions. Acid-base reactions can involve neutralization, but not every salt solution is neutral because some ions react with water.",
+"Example: hydrochloric acid reacts with sodium hydroxide: HCl + NaOH → NaCl + H₂O. The salt sodium chloride and water are formed in this neutralization reaction.",
+"Learn the definitions being used in your course and distinguish a base from an alkali. An alkali is a water-soluble base."
+],
+"pH and pOH":[
+"pH is a measure related to hydrogen-ion activity and is commonly introduced for dilute aqueous solutions as pH = −log₁₀[H⁺]. pOH is similarly defined as pOH = −log₁₀[OH⁻], where concentrations are expressed in mol L⁻¹ in the elementary model.",
+"At 25 °C for dilute aqueous solutions, pH + pOH = 14. A pH below 7 is acidic, pH 7 is neutral and pH above 7 is basic under this conventional condition.",
+"Example: if [H⁺] = 1.0 × 10⁻³ mol L⁻¹, pH = −log₁₀(10⁻³) = 3. If pOH is 5 at 25 °C, pH is 14 − 5 = 9.",
+"Remember that the neutral pH value depends on temperature. Use the specified conditions and avoid treating pH as a direct linear measure of acidity."
+],
+"Oxidation and reduction":[
+"Oxidation and reduction are paired processes in which electrons are transferred or oxidation states change. Oxidation is loss of electrons or an increase in oxidation number; reduction is gain of electrons or a decrease in oxidation number.",
+"A reducing agent donates electrons and is itself oxidized. An oxidizing agent accepts electrons and is itself reduced. Redox reactions can be analysed by assigning oxidation numbers and identifying the changes.",
+"Example: Zn + Cu²⁺ → Zn²⁺ + Cu. Zinc loses two electrons and is oxidized; copper(II) ions gain two electrons and are reduced.",
+"Use the mnemonic OIL RIG if helpful: oxidation is loss, reduction is gain of electrons. Always identify which species changes oxidation state."
+],
+"Hydrocarbons and functional groups":[
+"Organic chemistry studies carbon compounds, especially compounds containing carbon-hydrogen bonds. Hydrocarbons contain only carbon and hydrogen. They include alkanes, alkenes, alkynes and aromatic compounds.",
+"Functional groups are characteristic arrangements of atoms that influence how an organic molecule behaves in reactions. Common introductory examples include hydroxyl (alcohols), carboxyl (carboxylic acids), carbonyl groups, amino groups and halogen substituents.",
+"Example: methane CH₄ is an alkane with only single carbon-carbon bonds (in larger alkanes); ethene C₂H₄ contains a carbon-carbon double bond and is an alkene. Ethanol C₂H₅OH contains a hydroxyl group.",
+"Learn the general formula and structural feature of each homologous series in the course, and distinguish a functional group from the whole molecule."
+],
+"Meaning and functions of a library":[
+"A library is an organized collection of information resources and services that supports learning, teaching, research and personal development. Modern libraries provide printed materials and digital resources, along with guidance on finding and evaluating information.",
+"Library functions include selecting and organizing resources, lending materials, providing reference assistance, supporting research, offering study space and teaching information literacy. Academic libraries are designed to support the courses and research needs of their institution.",
+"Example: a student researching computer security may use a library catalogue to locate a textbook, access an electronic journal database and ask a librarian how to find credible sources.",
+"A library is more than a room containing books. Explain its information services and its role in responsible academic research."
+],
+"Library catalogues":[
+"A library catalogue is an organized record of resources held by a library. It allows users to search for books and other materials by details such as author, title, subject, keyword or identifier.",
+"A catalogue record commonly includes bibliographic information such as author, title, edition, publication details and location or availability. An online public access catalogue (OPAC) lets users search electronically and may display whether an item is available.",
+"Example: searching a book title may return the author, call number and shelf location. The call number helps the student locate the correct item within the library's classification arrangement.",
+"Distinguish the catalogue from the book itself and from a classification system. The catalogue describes and helps locate resources; classification organizes their subject arrangement."
+],
+"Plagiarism and academic integrity":[
+"Academic integrity means acting honestly, fairly and responsibly in learning and research. Plagiarism occurs when a person's words, ideas, data, images or other work are presented as one's own without proper acknowledgement.",
+"Plagiarism can include copying text without quotation and citation, paraphrasing too closely without attribution, submitting another person's work, or reusing work in a way that violates course rules. Correct referencing identifies the source so a reader can verify it.",
+"Example: if a student uses a definition from a textbook, they should cite the textbook. If the wording is copied exactly, quotation marks or an appropriate block quotation are also required under the style guide.",
+"Changing a few words does not automatically make borrowed ideas original. Keep careful source notes and follow the referencing style required by the lecturer."
+],
+"Parts of speech":[
+"Parts of speech classify words according to their grammatical roles. The traditional major categories include nouns, pronouns, verbs, adjectives, adverbs, prepositions, conjunctions and interjections.",
+"A noun names a person, place, thing or idea. A pronoun stands in for a noun. A verb expresses an action or state. An adjective modifies a noun; an adverb modifies a verb, adjective or another adverb. Prepositions show relationships, and conjunctions connect words or clauses.",
+"Example: in 'The careful student answered quickly', student is a noun, careful is an adjective, answered is a verb and quickly is an adverb.",
+"A word's part of speech depends on how it functions in a sentence. Do not classify a word without considering its context."
+],
+"Sentence construction":[
+"A sentence is a grammatically organized unit that expresses a complete thought. A basic English clause commonly includes a subject and a predicate; the predicate contains a verb and may include objects or complements.",
+"Sentences can be simple, compound, complex or compound-complex depending on the number and relationship of independent and dependent clauses. Correct construction requires appropriate word order, subject-verb agreement, punctuation and complete clauses.",
+"Example: 'The student revised the topic' is a simple sentence with subject 'The student' and predicate 'revised the topic'. 'The student revised, and her friend practised questions' is a compound sentence.",
+"A fragment lacks a complete independent clause. A run-on sentence joins independent clauses incorrectly. Read the sentence aloud and check that each clause is connected properly."
+],
+"Tenses and concord":[
+"Tense locates an action or state in time, commonly using present, past and future forms with different aspects. Concord, or agreement, means that grammatical elements match appropriately, especially subject and verb in number and person.",
+"Examples include 'She writes' (present simple), 'She wrote' (past simple) and 'She will write' (future expression). In standard subject-verb concord, a singular third-person subject generally takes a verb with -s in the present simple: 'The student reads.'",
+"Example: 'The list of books is on the table' uses is because the head subject is list, not the nearby plural noun books. The sentence 'The students are ready' uses are because students is plural.",
+"Find the true subject before choosing a verb. Do not let a nearby noun mislead you, and keep tense consistent unless the meaning requires a change."
+],
+"Reading comprehension":[
+"Reading comprehension is the ability to understand, interpret and evaluate a written passage. It involves identifying the main idea, locating supporting details, understanding vocabulary in context, recognizing tone and making justified inferences.",
+"An effective approach is to read the questions, read the passage carefully, identify the paragraph relevant to each question, and answer using evidence from the text. An inference must be supported by clues rather than personal assumptions.",
+"Example: if a passage states that attendance improved after the library extended its opening hours, a supported inference is that the longer opening hours may have made library use easier. It would not prove that every student attended more often.",
+"Answer what the passage supports. Avoid importing outside facts or exaggerating a conclusion beyond the evidence."
+],
+"Essay writing":[
+"An essay is a structured piece of writing that develops a central argument, explanation or discussion. Academic essays commonly contain an introduction, organized body paragraphs and a conclusion.",
+"The introduction presents the topic and purpose, often including a thesis statement. Each body paragraph should develop one main point with explanation and evidence. The conclusion brings the main ideas together without introducing an unrelated new argument.",
+"Example outline for an essay on responsible internet use: define the issue, discuss privacy, explain misinformation risks, describe safe practices and conclude with the importance of digital responsibility.",
+"Plan before writing, maintain a clear paragraph structure, support claims with credible evidence, revise grammar and punctuation, and reference borrowed material."
+],
+"Meaning of ICT":[
+"Information and Communication Technology (ICT) refers to digital technologies used to create, process, store, retrieve and communicate information. It includes computers, mobile devices, software, networks, databases and communication systems.",
+"ICT supports education, business, health, government and everyday communication. Its benefits include rapid information exchange, collaboration, access to learning resources and automation. Challenges include privacy risks, unequal access, cyber threats and the need for digital skills.",
+"Example: a student uses an online learning platform to download lecture materials, submit assignments and communicate with a lecturer. The platform combines software, storage and network communication.",
+"Do not reduce ICT to computers alone. Communication networks, software, data systems and connected devices are also part of the field."
+],
+"Online safety":[
+"Online safety involves protecting personal information, accounts, devices and wellbeing while using digital services. Risks include phishing, identity theft, malware, cyberbullying, misinformation, privacy exposure and unsafe downloads.",
+"Good practices include unique passwords, multi-factor authentication, software updates, secure connections, checking website addresses, reviewing privacy settings and avoiding suspicious attachments or links. Share only information necessary for a service.",
+"Example: a message claiming that a university account will be closed may pressure a student to click a link. Instead, visit the official university website directly or contact the institution through a known channel.",
+"Urgency and familiar logos do not prove a message is genuine. Verify requests independently and report suspicious activity."
+],
+"Electricity and electric charge":[
+"Electric charge is a property of matter responsible for electrical interactions. There are two types of charge, positive and negative. Like charges repel and unlike charges attract. Charge is measured in coulombs (C).",
+"Charge is conserved: it is transferred between bodies but not created or destroyed in an isolated system. The elementary charge has magnitude approximately 1.602 × 10⁻¹⁹ C. A neutral object has equal total positive and negative charge.",
+"Example: an object that gains electrons becomes negatively charged; an object that loses electrons becomes positively charged. The material's total charge changes because electrons move between objects.",
+"Do not confuse charge with current. Charge is the quantity of electricity; current is the rate at which charge flows."
+],
+"Electric fields and potential":[
+"An electric field describes the force that a positive test charge would experience per unit charge at a point. For a point charge, the field strength magnitude is E = k|Q|/r² in the simple vacuum model, directed away from positive charge and toward negative charge.",
+"Electric potential is potential energy per unit charge. Potential difference is the work done per unit charge in moving a charge between two points, with sign depending on the chosen direction and convention.",
+"Example: if 6 J of work is transferred when moving 2 C of charge between points, the magnitude of potential difference is V = W/Q = 6/2 = 3 V.",
+"Distinguish electric field strength from electric potential. Field is a vector; potential is a scalar. Use the stated sign convention in calculations."
+],
+"Ohm law":[
+"Ohm's law states that, for a conductor under constant physical conditions such as temperature, current is directly proportional to potential difference across it. The relationship is V = IR, where V is voltage, I current and R resistance.",
+"Resistance is measured in ohms (Ω). The law can be rearranged as I = V/R or R = V/I. A graph of voltage against current for an ohmic conductor is a straight line through the origin, with gradient R.",
+"Worked example: a 6 Ω resistor is connected to a 12 V supply. The current is I = V/R = 12/6 = 2 A.",
+"Do not assume every component obeys Ohm's law under all conditions. The relationship depends on the component and physical conditions."
+],
+"Series and parallel circuits":[
+"In a series circuit, components are connected in one path. The same current flows through each component, and the total resistance of ideal resistors is the sum: R_total = R₁ + R₂ + …. The supply voltage is shared among components.",
+"In a parallel circuit, components are connected across the same two nodes, so each branch has the same voltage. For ideal resistors, 1/R_total = 1/R₁ + 1/R₂ + …. The equivalent resistance is less than the smallest branch resistance.",
+"Example: two 6 Ω resistors in series give 12 Ω. The same two resistors in parallel give R_total = 3 Ω.",
+"Draw the circuit and identify the connection before selecting a formula. Do not use the series-resistance formula for parallel branches."
+],
+"Magnetism and magnetic fields":[
+"Magnetism is associated with moving electric charges and magnetic moments. A magnetic field is the region where a magnetic pole, moving charge or current experiences a magnetic force.",
+"Magnetic field lines are represented as continuous curves; outside a bar magnet they are drawn from north to south. The field around a straight current-carrying conductor forms circles, with direction determined by a hand-rule convention.",
+"Example: a compass needle aligns approximately with the local magnetic field. Around a straight wire, increasing current increases the magnetic field strength at a fixed distance.",
+"Field lines are a model for direction and relative strength, not physical threads. Where lines are drawn closer together, the field is represented as stronger."
+],
+"Electromagnetic induction":[
+"Electromagnetic induction is the production of an electromotive force (emf) when magnetic flux linked with a circuit changes. It is the operating principle behind electrical generators and many transformers.",
+"Faraday's law states that the induced emf is related to the rate of change of magnetic flux linkage. Lenz's law gives the direction: the induced current produces a magnetic effect that opposes the change in flux that caused it.",
+"Example: moving a bar magnet toward a coil changes the magnetic flux through the coil and produces an induced voltage. Holding the magnet still relative to the coil produces no continuing induced emf in the ideal situation.",
+"A changing magnetic field is essential. Faster movement or more turns can increase induced emf, but direction must be determined using Lenz's law."
+],
+"Electromagnetic waves":[
+"Electromagnetic waves are oscillating electric and magnetic fields that propagate through space. In a vacuum they travel at approximately 3.00 × 10⁸ m s⁻¹ and do not require a material medium.",
+"The electromagnetic spectrum includes radio waves, microwaves, infrared, visible light, ultraviolet, X-rays and gamma rays. They differ in wavelength and frequency but are all electromagnetic radiation.",
+"The wave relationship is c = fλ, where c is wave speed, f frequency and λ wavelength. Since c is constant in a vacuum, higher frequency corresponds to shorter wavelength.",
+"Do not confuse electromagnetic waves with mechanical waves. Sound requires a medium; electromagnetic waves can travel through a vacuum."
+],
+"Basic optics and light":[
+"Optics studies the behaviour of light, including reflection, refraction, image formation and optical instruments. Light travels in straight lines in a uniform medium under the ray model.",
+"Reflection obeys the law that the angle of incidence equals the angle of reflection, measured from the normal. Refraction occurs when light changes speed as it passes between media, causing its direction to change except when it enters along the normal.",
+"Example: a ray entering glass from air bends toward the normal because its speed decreases. Snell's law is n₁ sin θ₁ = n₂ sin θ₂, with angles measured from the normal.",
+"Draw the normal at the point where the ray meets the boundary. Do not measure angles from the surface itself."
+],
+"Introduction to word processing":[
+"Word processing is the use of software to create, edit, format, store and print text-based documents. A word processor makes it possible to revise content, control page layout, insert tables or images and prepare professional documents.",
+"Common features include text entry, editing, character and paragraph formatting, spell checking, page setup, headers and footers, tables, references and export to PDF. Microsoft Word is a widely used example.",
+"Practical example: to prepare an assignment, create a document, enter the title and body, apply heading styles, set margins and line spacing, insert page numbers, check spelling and save the final copy.",
+"Save the original editable document as well as a PDF copy when submitting or sharing. Check the final file's page breaks and formatting before printing."
+],
+"Text formatting":[
+"Text formatting changes the appearance of characters and paragraphs so that a document is readable and consistent. Character formatting includes font family, size, bold, italic, underline and font colour. Paragraph formatting includes alignment, indentation and spacing.",
+"Use formatting to communicate hierarchy, such as larger or bold headings and consistent body text. Built-in styles are preferable to manually formatting every heading because they make global changes and automatic navigation easier.",
+"Practical example: select the document title, apply a larger font and bold style, then apply Heading 1 to main sections and Heading 2 to subsections. Keep body text consistent.",
+"Avoid excessive fonts, colours and decorative effects. Formatting should support the content rather than make the document difficult to read."
+],
+"Page layout and margins":[
+"Page layout controls how content is arranged on a page. Important settings include page size, orientation, margins, columns, page breaks and section breaks.",
+"Portrait orientation is taller than it is wide; landscape is wider than it is tall. Margins define blank space around the content. Section breaks allow different layout settings within one document.",
+"Practical example: for a normal assignment, choose A4 paper, portrait orientation and the margin settings required by the lecturer. Insert a page break before a new major section if it should begin on a fresh page.",
+"Do not use repeated blank lines to force content onto another page. Use a page break or appropriate section break so the layout remains stable after editing."
+],
+"Tables":[
+"A table arranges information into rows and columns. Each intersection is a cell. Tables are useful for comparison, schedules, marks and structured information.",
+"In a word processor, insert a table with the required number of rows and columns, then enter data. Rows and columns can be added or removed, cells can be merged or split, and borders or shading can improve readability.",
+"Practical example: create a three-column table with headings Course, Credit Unit and Score. Enter one course per row and keep headings visually distinct.",
+"Use tables only when information benefits from a grid. Check that text fits within cells and that the table does not split awkwardly across pages."
+],
+"Headers and footers":[
+"A header is content that appears in the top margin area of pages, while a footer appears in the bottom margin area. They are commonly used for document titles, names, dates, section labels and page numbers.",
+"Most word processors allow headers and footers to be edited separately from the main body. Different first-page settings, odd/even page settings and section links can control whether they repeat identically throughout a document.",
+"Practical example: add the assignment title to the header and insert automatic page numbers in the footer. Automatic numbering updates when pages are added or removed.",
+"Use automatic page-number fields rather than typing numbers manually. Check section settings when a header or page number unexpectedly changes between pages."
+],
+"Spell check and grammar":[
+"Spelling and grammar tools identify possible writing problems and suggest corrections. They can detect many misspelled words, repeated words and grammatical patterns, but they do not fully understand the intended meaning of every sentence.",
+"A useful editing process is to run the spelling and grammar check, inspect each suggestion, read the document again and verify names, technical terms, numbers and citations manually.",
+"Example: a spell checker may identify 'recieve' as a likely misspelling of 'receive'. It may not detect a correctly spelled but incorrect word such as 'their' where 'there' is intended.",
+"Do not accept every suggestion automatically. The writer remains responsible for accuracy, meaning and academic style."
+],
+"References and table of contents":[
+"References identify sources used in a document and allow readers to locate them. A table of contents lists document headings and their page numbers, helping readers navigate a long assignment or report.",
+"Use the required citation style and enter complete source details. In a word processor, built-in heading styles can be used to generate an automatic table of contents that can be updated when headings or page numbers change.",
+"Practical example: apply Heading 1 to each main chapter, Heading 2 to subsections, then insert an automatic table of contents. Add citations and a reference list for sources used in the assignment.",
+"An automatic contents page depends on correctly applied heading styles. Update the table before submission and check that references match the citations in the document."
+]
+});
 let data=exact[t];
 if(!data){let subject=c.code+" "+c.name;data=[
 t+" is a topic within "+subject+". Begin by stating its accepted meaning in your own words, then identify the important terms and the main ideas that make the topic distinct.",
