@@ -1,10 +1,65 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0a1020"><title>LASU First Semester Study Hub</title><link rel="manifest" href="manifest.webmanifest"><style>
-:root{color-scheme:dark;--bg:#080d19;--panel:#111a2c;--panel2:#17233a;--text:#f4f6ff;--muted:#aab6cc;--accent:#9b8cff;--line:#273550;--green:#63d6ad}*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0,#20254b 0,transparent 34%),var(--bg);color:var(--text);font:15px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}button,input{font:inherit}header{padding:28px max(20px,calc((100% - 1180px)/2));border-bottom:1px solid var(--line);background:#0a1020dd;position:sticky;top:0;z-index:5;backdrop-filter:blur(18px)}.brand{font-size:12px;letter-spacing:.16em;color:var(--accent);font-weight:800}.hero{max-width:1180px;margin:36px auto 24px;padding:0 20px}.hero h1{font-size:clamp(30px,6vw,54px);line-height:1.04;max-width:760px;margin:10px 0}.hero p,.muted{color:var(--muted)}.stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}.stat,.card{background:linear-gradient(145deg,var(--panel),#0f1728);border:1px solid var(--line);border-radius:18px;padding:17px}.stat b{display:block;font-size:23px}.layout{max-width:1180px;margin:auto;padding:0 20px 60px;display:grid;grid-template-columns:270px 1fr;gap:20px}.side{position:sticky;top:120px;align-self:start}.card{margin-bottom:14px}.section-title{font-size:20px;margin:0 0 12px}.course-btn,.action{width:100%;border:1px solid var(--line);background:var(--panel);color:var(--text);border-radius:12px;padding:12px;text-align:left;margin:4px 0;cursor:pointer}.course-btn.active,.action.primary{border-color:var(--accent);background:#302b59}.course-btn small{display:block;color:var(--muted)}.tag{font-size:11px;color:var(--green);font-weight:800}.progress{height:7px;background:#27334a;border-radius:20px;overflow:hidden;margin:12px 0}.progress i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--green));width:0}.topic{display:flex;gap:12px;align-items:flex-start;padding:12px;border-bottom:1px solid var(--line)}.topic input{margin-top:5px;accent-color:var(--accent);width:18px;height:18px}.topic label{flex:1}.topic small{display:block;color:var(--muted)}.row{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}.pill{padding:5px 10px;border:1px solid var(--line);border-radius:20px;color:var(--muted);font-size:12px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.q{padding:16px;border:1px solid var(--line);border-radius:14px;margin:12px 0;background:#0c1424}.option{display:block;padding:10px;border:1px solid var(--line);border-radius:10px;margin:8px 0;cursor:pointer}.option input{margin-right:8px}.feedback{color:var(--green);margin-top:10px}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0}.tabs button{width:auto}.hide{display:none}.notice{border-left:3px solid #e5b65f;padding:12px;background:#302719;border-radius:8px;color:#f7dfb2;margin:10px 0}footer{text-align:center;color:var(--muted);padding:25px}@media(max-width:800px){.layout{grid-template-columns:1fr}.side{position:static}.grid{grid-template-columns:1fr}header{position:static}.course-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}}@media(max-width:440px){.course-list{grid-template-columns:1fr}}
-.lesson{border:1px solid var(--line);background:#101b30;border-radius:14px;padding:16px;margin:12px 0}.lesson h3{margin:0 0 8px}.lesson p{margin:8px 0;color:#d8e1f2}.lesson .sub{color:var(--accent);font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}.lesson ul{margin:8px 0;padding-left:22px;color:#d8e1f2}.lesson li{margin:6px 0}.topic-head{display:flex;align-items:flex-start;gap:12px}.topic-head label{flex:1}.open-note{width:auto!important;padding:7px 11px!important;margin:0!important;font-size:12px}.answer-box{border:1px solid var(--line);border-radius:12px;padding:14px;margin-top:12px;background:#142139}.answer-box.good{border-color:#328c70}.answer-box.bad{border-color:#c36b6b}.answer-box strong{display:block;margin-bottom:5px}.option:has(input:checked){border-color:var(--accent);background:#29264a}.action:disabled{opacity:.45;cursor:not-allowed}.lesson details{margin-top:10px}.lesson summary{cursor:pointer;color:var(--accent);font-weight:700}.mobile-hint{font-size:13px;color:var(--muted)}</style></head><body>
-<header><div class="brand">LASU • FIRST SEMESTER</div><div class="row"><b>STUDY HUB</b><span class="pill">Personal study plan</span></div></header>
-<section class="hero"><div class="tag">YOUR SEMESTER, UNDER CONTROL</div><h1>Study with a plan.<br><span style="color:var(--accent)">Track every topic.</span></h1><p>Longer lesson notes, topic checklists and 200 understanding checks per course. Your progress is saved on this device.</p><div class="stats"><div class="stat"><b>12</b><span class="muted">Courses</span></div><div class="stat"><b>200</b><span class="muted">Practice prompts per course</span></div><div class="stat"><b id="doneCount">0%</b><span class="muted">Progress completed</span></div></div></section>
-<div class="layout"><aside class="side card"><h2 class="section-title">Your courses</h2><div class="course-list" id="courses"></div><div class="progress"><i id="bar"></i></div><small class="muted" id="progressText">0 topics completed</small></aside><main><section class="card"><div class="row"><div><div class="tag">CURRENT COURSE</div><h2 id="courseTitle" class="section-title">Choose a course</h2><p id="courseMeta" class="muted">Start with your priority courses.</p></div><span id="priority" class="pill">PRIORITY</span></div><div class="tabs"><button class="action primary" data-tab="topics">Lessons & notes</button><button class="action" data-tab="quiz">Practice questions</button></div><div id="topicsPanel"></div><div id="quizPanel" class="hide"></div></section></main></div><footer>Built for focused learning • Confirm all course outlines with your LASU lecturers.</footer>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#080d19">
+<title>LASU Study Hub | JagX & JRILICENSE</title>
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+:root{color-scheme:dark;--bg:#080d19;--panel:#111a2c;--panel2:#17233a;--text:#f4f6ff;--muted:#aab6cc;--accent:#a99cff;--line:#293650;--green:#63d6ad;--gold:#e9c27a}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 78% -10%,#34305d 0,transparent 35%),var(--bg);color:var(--text);font:15px/1.6 system-ui,-apple-system,Segoe UI,sans-serif;min-height:100vh}
+button,input{font:inherit}button{cursor:pointer}
+.topbar{position:sticky;top:0;z-index:10;background:#080d19eF;border-bottom:1px solid var(--line);backdrop-filter:blur(18px)}
+.top-inner{max-width:1160px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brandmark{display:flex;align-items:center;gap:11px}.brand-icon{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(145deg,#a99cff,#5f55a5);color:white;font-weight:900;font-size:16px;box-shadow:0 8px 28px #7e70d633}
+.brand-name{font-size:15px;font-weight:850;letter-spacing:.04em}.brand-sub{font-size:11px;color:var(--muted);letter-spacing:.13em;text-transform:uppercase}
+.top-right{color:var(--muted);font-size:12px;text-align:right}.top-right strong{display:block;color:var(--text);font-size:13px}
+main{max-width:1160px;margin:auto;padding:30px 22px 70px}
+.eyebrow{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--green);font-weight:850}
+.hero{border:1px solid #373654;background:linear-gradient(125deg,#1c2140 0%,#171b31 58%,#121a2b 100%);border-radius:24px;padding:clamp(22px,5vw,42px);position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:250px;height:250px;border:1px solid #ffffff12;border-radius:50%;right:-70px;top:-100px;box-shadow:0 0 0 28px #ffffff08,0 0 0 58px #ffffff05;pointer-events:none}
+.hero h1{font-size:clamp(32px,6vw,55px);line-height:1.07;max-width:720px;letter-spacing:-.04em;margin:12px 0}
+.hero p{max-width:650px;color:#c4cce0;margin:12px 0 0}.hero-line{color:var(--accent)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0 28px}
+.stat{padding:15px 17px;border:1px solid var(--line);background:#111a2c;border-radius:16px}.stat b{display:block;font-size:25px;letter-spacing:-.03em}.stat span{color:var(--muted);font-size:12px}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin:28px 0 14px}.section-head h2{font-size:23px;margin:3px 0}.section-head p{margin:0;color:var(--muted);font-size:13px}
+.section-grid,.course-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.section-card,.course-card{width:100%;text-align:left;color:var(--text);border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,#151f34,#101827);padding:19px;transition:transform .16s,border-color .16s,background .16s;min-height:170px}
+.section-card:hover,.course-card:hover{transform:translateY(-3px);border-color:#8276ca;background:linear-gradient(145deg,#202645,#131d31)}
+.section-icon{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:#282747;color:var(--accent);font-size:20px;margin-bottom:16px}
+.section-card h3,.course-card h3{font-size:17px;margin:0 0 5px}.section-card p,.course-card p{color:var(--muted);font-size:13px;margin:0}.card-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:18px;color:#c7c1ff;font-size:12px;font-weight:750}
+.pill{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:30px;padding:5px 10px;color:var(--muted);font-size:11px}
+.breadcrumbs{display:flex;align-items:center;gap:8px;flex-wrap:wrap;color:var(--muted);font-size:13px;margin:4px 0 22px}
+.crumb{border:0;background:none;color:#c7c1ff;padding:3px 0}.crumb:hover{text-decoration:underline}.crumb-current{color:var(--text);font-weight:700}
+.page-title{font-size:clamp(28px,5vw,42px);line-height:1.12;letter-spacing:-.035em;margin:4px 0 8px}.page-copy{color:var(--muted);margin:0 0 22px;max-width:740px}
+.course-card{min-height:155px}.course-code{font-size:12px;color:var(--accent);font-weight:850;letter-spacing:.09em;margin-bottom:8px}.course-card .card-foot{margin-top:14px}
+.course-top{border:1px solid var(--line);border-radius:22px;background:linear-gradient(140deg,#19223b,#111a2c);padding:23px;margin-bottom:16px}
+.course-top h1{font-size:clamp(25px,4vw,38px);letter-spacing:-.03em;line-height:1.12;margin:7px 0}.course-top p{color:var(--muted);margin:0}
+.course-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}
+.btn{border:1px solid var(--line);border-radius:12px;padding:10px 14px;background:#17233a;color:var(--text);font-weight:700}
+.btn:hover{border-color:var(--accent)}.btn-primary{background:#554c91;border-color:#8175c9}.btn-quiet{background:transparent}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}.tabs .btn.active{background:#302b59;border-color:var(--accent);color:white}
+.content-panel{border:1px solid var(--line);background:#0e1728;border-radius:20px;padding:clamp(14px,3vw,22px)}
+.panel-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.panel-heading h2{font-size:20px;margin:0}.panel-heading p{margin:4px 0 0;color:var(--muted);font-size:13px}
+.search-wrap{margin:16px 0}.search-wrap input{width:100%;border:1px solid var(--line);background:#080f1d;color:var(--text);border-radius:12px;padding:12px 14px;outline:none}.search-wrap input:focus{border-color:var(--accent)}
+.lesson-list{display:grid;gap:10px;margin-top:14px}.lesson-row{display:grid;grid-template-columns:28px 1fr;gap:10px;align-items:start;border:1px solid var(--line);border-radius:14px;padding:14px;background:#111c30}
+.lesson-check{width:18px;height:18px;accent-color:var(--accent);margin:4px 0 0}.lesson{min-width:0}.lesson summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:flex-start;gap:12px}.lesson summary::-webkit-details-marker{display:none}.lesson summary:after{content:"＋";color:var(--accent);font-size:19px;line-height:1}.lesson[open] summary:after{content:"−"}.lesson-title{font-weight:780}.lesson-meta{display:block;color:var(--muted);font-size:12px;margin-top:2px}
+.lesson-body{border-top:1px solid var(--line);margin-top:13px;padding-top:12px}.lesson-body h4{color:var(--accent);font-size:11px;letter-spacing:.11em;text-transform:uppercase;margin:13px 0 4px}.lesson-body p{color:#d8e1f2;margin:5px 0 10px;line-height:1.7}
+.progress{height:7px;background:#27334a;border-radius:20px;overflow:hidden;margin:12px 0}.progress i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--green));width:0}
+.empty{border:1px dashed var(--line);border-radius:14px;padding:22px;color:var(--muted);text-align:center}
+.q{padding:18px;border:1px solid var(--line);border-radius:15px;margin:14px 0;background:#0b1424}.q h3{font-size:18px}.option{display:block;padding:12px;border:1px solid var(--line);border-radius:11px;margin:9px 0;cursor:pointer}.option input{margin-right:9px;accent-color:var(--accent)}.option:has(input:checked){border-color:var(--accent);background:#29264a}
+.answer-box{border:1px solid var(--line);border-radius:12px;padding:14px;margin-top:12px;background:#142139}.answer-box.good{border-color:#328c70}.answer-box.bad{border-color:#c36b6b}.answer-box strong{display:block;margin-bottom:5px}.answer-box p{margin:7px 0;color:#e1e7f2}
+.mobile-hint{font-size:13px;color:var(--muted)}.muted{color:var(--muted)}.hide{display:none!important}
+.notice{border-left:3px solid var(--gold);padding:12px;background:#302719;border-radius:8px;color:#f7dfb2;margin:14px 0;font-size:13px}
+footer{border-top:1px solid var(--line);text-align:center;color:var(--muted);padding:26px 18px;font-size:12px}footer strong{color:var(--text)}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(max-width:850px){.section-grid,.course-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:570px){main{padding:22px 15px 50px}.top-inner{padding:11px 15px}.brand-icon{width:38px;height:38px}.top-right{font-size:10px}.stats{gap:8px}.stat{padding:12px}.stat b{font-size:21px}.section-grid,.course-grid{grid-template-columns:1fr}.section-card,.course-card{min-height:140px}.hero{border-radius:19px}.lesson-row{padding:11px}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="top-inner"><div class="brandmark"><div class="brand-icon">JX</div><div><div class="brand-name">LASU STUDY HUB</div><div class="brand-sub">By JagX &amp; JRILICENSE</div></div></div><div class="top-right"><strong>First Semester</strong>Personal learning workspace</div></div></header>
+<main id="app"></main>
+<footer>Made for focused learning<br><strong>BY JAGX &amp; JRILICENSE</strong><br><span>Confirm provisional course outlines with your lecturers.</span></footer>
 <script>
 const raw=[
 ["COS 107","PYTHON PROGRAMMING I","Very High","Introduction to programming|Programming languages and their types|Introduction to Python|Python setup and editor|First Python program|Syntax and indentation|Comments|Variables and constants|Integers floats strings booleans|Type conversion|Arithmetic operators|Comparison operators|Logical operators|Assignment operators|User input|print output|if elif else|Nested conditions|for and while loops|break and continue|String operations|Lists|Tuples and dictionaries|Sets|Functions and parameters|Return statements|Modules|Error handling|File handling|Problem solving|Simple Python projects"],
@@ -21,10 +76,80 @@ const raw=[
 ["COS 105","INTRODUCTION TO WORD PROCESSING (ELECTIVE)","Elective","Introduction to word processing|Types and uses of word processors|Microsoft Word|Creating documents|Opening and saving|Editing and deleting text|Copy cut and paste|Text formatting|Fonts sizes and colours|Paragraph formatting|Line spacing and alignment|Bullets and numbering|Page layout and margins|Headers and footers|Page numbering|Tables|Pictures and shapes|Spell check and grammar|References and table of contents|Printing and PDF export|Formal letter practical|Formatted assignment|Create a table|Insert pictures and page numbers|Save as PDF"]
 ];
 const courses=raw.map((r,i)=>({code:r[0],name:r[1],priority:r[2],topics:r[3].split("|"),rank:i}));
-let current=0,tab="topics",quizIndex=0,score=0,answered=false;const key="lasu-study-progress-v1";let saved={};try{saved=JSON.parse(localStorage.getItem(key)||"{}")}catch{}
-const $=id=>document.getElementById(id);const save=()=>localStorage.setItem(key,JSON.stringify(saved));const isDone=(c,t)=>!!saved[c+"-"+t];const total=()=>courses.reduce((n,c)=>n+c.topics.length,0);const done=()=>Object.values(saved).filter(Boolean).length;
-function renderCourses(){$("courses").innerHTML=courses.map((c,i)=>'<button class="course-btn '+(i===current?'active':'')+'" data-course="'+i+'"><b>'+c.code+'</b><small>'+c.name+'</small><small>'+c.priority+'</small></button>').join("");document.querySelectorAll("[data-course]").forEach(b=>b.onclick=()=>{current=+b.dataset.course;quizIndex=0;render()})}
-function render(){let c=courses[current];$("courseTitle").textContent=c.code+" — "+c.name;$("courseMeta").textContent=c.topics.length+" study topics • "+c.priority;$("priority").textContent=c.priority.toUpperCase();$("topicsPanel").classList.toggle("hide",tab!=="topics");$("quizPanel").classList.toggle("hide",tab!=="quiz");document.querySelectorAll("[data-tab]").forEach(b=>b.classList.toggle("primary",b.dataset.tab===tab));renderCourses();renderTopics();renderProgress();if(tab==="quiz")renderQuiz()}
+const groups=[
+{id:"priority",title:"Priority study courses",description:"Start here — these courses are at the top of your study plan.",icon:"✦",courseCodes:["COS 107","COS 101","CSC 131","MAT 101","MAT 161"]},
+{id:"core",title:"Other compulsory courses",description:"Continue your revision with the rest of your semester courses.",icon:"▤",courseCodes:["PHY 101","PHY 107","BIO 101","CHM 101","GNS 111"]},
+{id:"electives",title:"Elective courses",description:"Choose the elective courses that apply to your registration.",icon:"◇",courseCodes:["PHY 103","COS 105"]}
+];
+let current=0,screen="home",activeGroup="priority",tab="notes",quizIndex=0,score=0,answered=false;
+const key="lasu-study-progress-v1";let saved={};try{saved=JSON.parse(localStorage.getItem(key)||"{}")}catch{}
+const $=id=>document.getElementById(id);
+const app=$("app");
+const save=()=>{try{localStorage.setItem(key,JSON.stringify(saved))}catch{}};
+const isDone=(c,t)=>!!saved[c+"-"+t];
+const total=()=>courses.reduce((n,c)=>n+c.topics.length,0);
+const done=()=>Object.values(saved).filter(Boolean).length;
+const pct=()=>Math.round(done()/total()*100);
+const selectedCourse=()=>courses[current];
+const groupNow=()=>groups.find(g=>g.id===activeGroup)||groups[0];
+const esc=s=>String(s).replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
+function breadcrumbs(items){return '<nav class="breadcrumbs" aria-label="Breadcrumb">'+items.map((x,i)=>i===items.length-1?'<span class="crumb-current">'+esc(x.label)+'</span>':'<button class="crumb" data-route="'+x.route+'">'+esc(x.label)+'</button><span aria-hidden="true">/</span>').join("")+'</nav>'}
+function renderHome(){
+app.innerHTML='<section class="hero"><div class="eyebrow">YOUR SEMESTER, ORGANIZED</div><h1>Learn with clarity.<br><span class="hero-line">Prepare with confidence.</span></h1><p>Choose a study section, select one of your courses, then enter its notes and practice area. Your completed topics are saved on this device.</p></section>'+
+'<section class="stats"><div class="stat"><b>'+courses.length+'</b><span>Courses in your plan</span></div><div class="stat"><b>'+total()+'</b><span>Topics to study</span></div><div class="stat"><b>'+pct()+'%</b><span>Overall topic progress</span></div></section>'+
+'<div class="section-head"><div><div class="eyebrow">YOUR STUDY SPACE</div><h2>Choose a study section</h2><p>Each section opens a course list. Select a course to enter its notes.</p></div></div>'+
+'<div class="section-grid">'+groups.map(g=>'<button class="section-card" data-group="'+g.id+'"><div class="section-icon">'+g.icon+'</div><h3>'+g.title+'</h3><p>'+g.description+'</p><div class="card-foot"><span>'+g.courseCodes.length+' courses</span><span>View courses →</span></div></button>').join("")+'</div>'+
+'<div class="section-head"><div><div class="eyebrow">YOUR PROGRESS</div><h2>Semester completion</h2><p>'+done()+' of '+total()+' topics completed across all courses.</p></div><span class="pill">'+pct()+'% complete</span></div><div class="progress"><i style="width:'+pct()+'%"></i></div>';
+}
+function renderGroup(){
+const g=groupNow(),list=g.courseCodes.map(code=>courses.find(c=>c.code===code)).filter(Boolean);
+app.innerHTML=breadcrumbs([{label:"Study home",route:"home"},{label:g.title}])+
+'<div class="eyebrow">COURSE SELECTION</div><h1 class="page-title">'+g.title+'</h1><p class="page-copy">'+g.description+' Choose a course below. Opening a course takes you directly to its lesson notes.</p>'+
+'<div class="search-wrap"><input id="courseSearch" type="search" placeholder="Search courses in this section..." aria-label="Search courses"></div>'+
+'<div class="course-grid" id="courseGrid">'+list.map(c=>'<button class="course-card" data-open-course="'+c.rank+'"><div class="course-code">'+c.code+'</div><h3>'+c.name+'</h3><p>'+c.topics.length+' topics in this study outline</p><div class="card-foot"><span class="pill">'+c.priority+'</span><span>Open notes →</span></div></button>').join("")+'</div>';
+app.querySelectorAll("[data-open-course]").forEach(b=>b.onclick=()=>openCourse(Number(b.dataset.openCourse)));
+$("courseSearch").oninput=e=>{let q=e.target.value.toLowerCase();app.querySelectorAll("[data-open-course]").forEach(b=>b.classList.toggle("hide",!b.textContent.toLowerCase().includes(q)));};
+app.querySelector('[data-route="home"]').onclick=()=>goHome();
+}
+function renderCourse(){
+const c=selectedCourse(),g=groups.find(g=>g.courseCodes.includes(c.code))||groups[0];
+app.innerHTML=breadcrumbs([{label:"Study home",route:"home"},{label:g.title,route:"group"},{label:c.code+" · "+c.name}])+
+'<section class="course-top"><div class="eyebrow">COURSE NOTES &amp; REVISION</div><span class="pill">'+c.priority+'</span><h1>'+c.code+' — '+c.name+'</h1><p>'+c.topics.length+' topics in this course outline. Start with the lesson notes, mark topics complete as you learn, and use the practice area to check your understanding.</p><div class="course-actions"><button class="btn btn-primary" id="showNotes">Open lesson notes</button><button class="btn btn-quiet" id="showPractice">Practice questions</button></div></section>'+
+'<div class="tabs"><button class="btn '+(tab==="notes"?"active":"")+'" data-tab="notes">Lesson notes</button><button class="btn '+(tab==="practice"?"active":"")+'" data-tab="practice">Practice</button></div>'+
+'<section id="notesPanel" class="content-panel '+(tab==="notes"?"":"hide")+'">'+(tab==="notes"?renderNotesHtml(c):"")+'</section>'+
+'<section id="practicePanel" class="content-panel '+(tab==="practice"?"":"hide")+'">'+(tab==="practice"?'':"")+'</section>';
+app.querySelectorAll('[data-route="home"]').forEach(b=>b.onclick=()=>goHome());
+app.querySelectorAll('[data-route="group"]').forEach(b=>b.onclick=()=>goGroup(g.id));
+app.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>setTab(b.dataset.tab));
+$("showNotes").onclick=()=>setTab("notes");
+$("showPractice").onclick=()=>setTab("practice");
+bindTopicControls(c);
+if(tab==="practice")renderQuiz();
+}
+function renderNotesHtml(c){
+return '<div class="panel-heading"><div><h2>Lesson notes</h2><p>Open any topic to read its full explanation and example.</p></div><span class="pill">'+c.topics.filter((t,i)=>isDone(c.code,i)).length+' / '+c.topics.length+' completed</span></div>'+
+'<div class="progress"><i style="width:'+Math.round(c.topics.filter((t,i)=>isDone(c.code,i)).length/c.topics.length*100)+'%"></i></div>'+
+'<div class="lesson-list">'+c.topics.map((t,i)=>{let d=lessonFor(c,t);return '<div class="lesson-row"><input class="lesson-check" type="checkbox" aria-label="Mark '+esc(t)+' completed" data-topic-check="'+i+'" '+(isDone(c.code,i)?"checked":"")+'><details class="lesson"><summary><span><span class="lesson-title">'+(i+1)+'. '+esc(t)+'</span><span class="lesson-meta">Study explanation · Example · Exam guidance</span></span></summary><div class="lesson-body"><h4>1. Meaning and foundation</h4><p>'+esc(d[0])+'</p><h4>2. Understand the concept</h4><p>'+esc(d[1])+'</p><h4>3. Worked example or application</h4><p>'+esc(d[2])+'</p><h4>4. Exam tips and common mistakes</h4><p>'+esc(d[3])+'</p></div></details></div>'}).join("")+'</div>';
+}
+function bindTopicControls(c){
+app.querySelectorAll("[data-topic-check]").forEach(box=>box.onchange=()=>{saved[c.code+"-"+box.dataset.topicCheck]=box.checked;save();const panel=$("notesPanel");let progress=panel.querySelector(".progress i");const count=c.topics.filter((t,i)=>isDone(c.code,i)).length;panel.querySelector(".pill").textContent=count+" / "+c.topics.length+" completed";progress.style.width=Math.round(count/c.topics.length*100)+"%";});
+}
+function setTab(which){
+tab=which;
+const c=selectedCourse();
+$("notesPanel").classList.toggle("hide",which!=="notes");
+$("practicePanel").classList.toggle("hide",which!=="practice");
+app.querySelectorAll("[data-tab]").forEach(b=>b.classList.toggle("active",b.dataset.tab===which));
+if(which==="practice")renderQuiz();
+}
+function openCourse(index){current=index;tab="notes";quizIndex=0;score=0;answered=false;screen="course";renderCourse();}
+function goGroup(id){activeGroup=id;screen="group";renderGroup();}
+function goHome(){screen="home";renderHome();}
+function render(){
+if(screen==="home")renderHome();
+else if(screen==="group")renderGroup();
+else renderCourse();
+}
 function lessonFor(c,t){
 const exact={
 "Introduction to Python":["Python is a high-level, general-purpose programming language designed to make code readable. A program is a set of instructions that a computer follows to perform a task. Python is widely used in automation, data analysis, web development and artificial intelligence.","A Python program is normally written in a .py file and executed by the Python interpreter. The interpreter reads the instructions and reports syntax or runtime errors. Python uses indentation to show blocks of code, so consistent spacing is essential.","Example: print(2 + 3) displays 5. The print function sends information to the output screen, while the expression 2 + 3 is evaluated first.","Do not confuse Python with the interpreter: Python is the language; the interpreter is the program that executes Python code."],
@@ -60,31 +185,34 @@ t+" is a topic within "+subject+". Begin by stating its accepted meaning in your
 ]}
 return data
 }
-function renderTopics(){
-let c=courses[current];
-$("topicsPanel").innerHTML='<p class="muted">Open any lesson to read the explanation. Tick it when you can explain the idea without looking. Your progress is saved on this device.</p>'+c.topics.map((t,i)=>{let d=lessonFor(c,t);return '<article class="lesson"><div class="topic-head"><input type="checkbox" id="t'+i+'" '+(isDone(c.code,i)?'checked':'')+'><label for="t'+i+'"><b>'+(i+1)+'. '+t+'</b><small class="muted">Lesson notes • 4 learning points</small></label><button class="action open-note" data-note="'+i+'">Open notes</button></div><div id="note'+i+'" class="hide"><p class="sub">1 · Meaning and foundation</p><p>'+d[0]+'</p><p class="sub">2 · Understand the concept</p><p>'+d[1]+'</p><p class="sub">3 · Worked example or application</p><p>'+d[2]+'</p><p class="sub">4 · Exam tips and common mistakes</p><p>'+d[3]+'</p></div></article>'}).join("");
-c.topics.forEach((t,i)=>{$("t"+i).onchange=e=>{saved[c.code+"-"+i]=e.target.checked;save();renderProgress()};document.querySelector('[data-note="'+i+'"]').onclick=()=>{let el=$("note"+i),open=el.classList.toggle("hide")===false;document.querySelector('[data-note="'+i+'"]').textContent=open?"Close notes":"Open notes"}})
-}
 function buildQuestion(c,index){
 const topic=c.topics[index%c.topics.length],d=lessonFor(c,topic),correct=d[0];
 const distractors=[
-"This topic is mainly about memorising unrelated facts without understanding their meaning.",
-"This topic describes a completely different area and has no connection to the course being studied.",
-"This topic is only a study timetable; it does not involve a concept, method or body of knowledge."
+"This description confuses the topic with an unrelated idea and does not explain its central meaning.",
+"This option describes a different subject area rather than the selected course topic.",
+"This statement does not define the topic or explain a valid principle connected to it."
 ];
-const all=[correct,...distractors];const shift=(index*7)%4;const opts=all.map((_,i)=>all[(i+shift)%4]);const correctIndex=opts.indexOf(correct);
-return {topic,correct,opts,correctIndex,detail:d[1]+"\n\n"+d[2]+"\n\n"+d[3]};
+const all=[correct,...distractors],shift=(index*7)%4,opts=all.map((_,i)=>all[(i+shift)%4]);
+return {topic,correct,opts,correctIndex:opts.indexOf(correct),detail:d[1]+" "+d[2]+" "+d[3]};
 }
 function renderQuiz(){
-let c=courses[current],n=quizIndex+1,q=buildQuestion(c,quizIndex);
-$("quizPanel").innerHTML='<div class="row"><b>Practice '+n+' / 200</b><span class="pill">Score: '+score+'</span></div><div class="progress"><i style="width:'+n/2+'%"></i></div><div class="q"><div class="tag">'+c.code+' • UNDERSTANDING CHECK</div><h3>Which option gives the most accurate explanation of <em>'+q.topic+'</em>?</h3>'+q.opts.map((v,i)=>'<label class="option"><input type="radio" name="answer" value="'+i+'" '+(answered?'disabled':'')+'>'+String.fromCharCode(65+i)+'. '+v+'</label>').join("")+'<div id="feedback"></div></div><div class="row"><button class="action" id="resetQuiz">Restart practice</button><button class="action primary" id="checkAnswer" '+(answered?'disabled':'')+'>Check my answer</button><button class="action primary" id="nextQ" '+(!answered?'disabled':'')+'>Next question →</button></div><p class="mobile-hint">Choose an option, then tap “Check my answer”. If it is wrong, the correct answer and explanation will appear immediately.</p><p class="muted">Practice prompts are generated from the lesson notes; they are revision checks, not official LASU past questions.</p>';
-$("checkAnswer").onclick=()=>{let chosen=document.querySelector('input[name="answer"]:checked');if(!chosen){$("feedback").textContent="Choose an answer first.";return}answered=true;let ok=Number(chosen.value)===q.correctIndex;if(ok)score++;document.querySelectorAll('input[name="answer"]').forEach(x=>x.disabled=true);$("checkAnswer").disabled=true;$("nextQ").disabled=false;let box=document.createElement("div");box.className="answer-box "+(ok?"good":"bad");box.innerHTML='<strong>'+(ok?'That is correct. Well done!':'Not quite — let us learn from it.')+'</strong><p><b>Correct answer:</b> '+String.fromCharCode(65+q.correctIndex)+'. '+q.correct+'</p><p><b>Explanation:</b> '+q.detail+'</p>'; $("feedback").replaceChildren(box);$("quizPanel").querySelector(".row .pill").textContent="Score: "+score};
-$("nextQ").onclick=()=>{if(!answered)return;quizIndex=(quizIndex+1)%200;answered=false;renderQuiz()};
-$("resetQuiz").onclick=()=>{quizIndex=0;score=0;answered=false;renderQuiz()};
+const c=selectedCourse(),n=quizIndex+1,q=buildQuestion(c,quizIndex),panel=$("practicePanel");
+panel.innerHTML='<div class="panel-heading"><div><h2>Understanding check</h2><p>Answer one question at a time. Your answer and explanation appear after checking.</p></div><span class="pill">Score: '+score+'</span></div><div class="progress"><i style="width:'+n/2+'%"></i></div><div class="q"><div class="eyebrow">'+c.code+' · QUESTION '+n+' OF 200</div><h3>Which option gives the most accurate explanation of <em>'+esc(q.topic)+'</em>?</h3>'+q.opts.map((v,i)=>'<label class="option"><input type="radio" name="answer" value="'+i+'">'+String.fromCharCode(65+i)+'. '+esc(v)+'</label>').join("")+'<div id="feedback"></div></div><div class="course-actions"><button class="btn" id="resetQuiz">Restart practice</button><button class="btn btn-primary" id="checkAnswer">Check my answer</button><button class="btn" id="nextQ" disabled>Next question →</button></div><p class="mobile-hint">These topic checks are generated from the lesson notes to help you revise. They are not official LASU past questions.</p>';
+$("checkAnswer").onclick=()=>{
+const chosen=panel.querySelector('input[name="answer"]:checked');
+if(!chosen){$("feedback").innerHTML='<p class="muted">Select an option before checking your answer.</p>';return;}
+answered=true;const correct=Number(chosen.value)===q.correctIndex;if(correct)score++;
+panel.querySelectorAll('input[name="answer"]').forEach(x=>x.disabled=true);
+$("checkAnswer").disabled=true;$("nextQ").disabled=false;
+$("feedback").innerHTML='<div class="answer-box '+(correct?"good":"bad")+'"><strong>'+(correct?"Correct — well done.":"Not quite. Use this explanation to learn the topic.")+'</strong><p><b>Correct answer:</b> '+String.fromCharCode(65+q.correctIndex)+'. '+esc(q.correct)+'</p><p><b>Why:</b> '+esc(q.detail)+'</p></div>';
+panel.querySelector(".panel-heading .pill").textContent="Score: "+score;
+};
+$("nextQ").onclick=()=>{if(!answered)return;quizIndex=(quizIndex+1)%200;answered=false;renderQuiz();};
+$("resetQuiz").onclick=()=>{quizIndex=0;score=0;answered=false;renderQuiz();};
 }
-
-function renderProgress(){let pct=Math.round(done()/total()*100);$("doneCount").textContent=pct+"%";$("bar").style.width=pct+"%";$("progressText").textContent=done()+" of "+total()+" topics completed"}
-function renderQuiz(){let c=courses[current],topic=c.topics[quizIndex%c.topics.length],n=quizIndex+1;let choices=["A","B","C","D"],correct=quizIndex%4;let options=[ "A clear explanation of "+topic, "An unrelated idea that does not describe "+topic, "A random guess without evidence", "A term from a different subject"];let rotated=options.map((_,i)=>options[(i+correct)%4]);let answer=choices[correct];$("quizPanel").innerHTML='<div class="row"><b>Question '+n+' of 200</b><span class="pill">Score: '+score+'</span></div><div class="progress"><i style="width:'+n/2+'%"></i></div><div class="q"><div class="tag">'+c.code+' • REVISION</div><h3>Which statement best describes or applies to <em>'+topic+'</em>?</h3>'+rotated.map((v,i)=>'<label class="option"><input type="radio" name="answer" value="'+choices[i]+'" '+(answered?'disabled':'')+'>'+choices[i]+'. '+v+'</label>').join("")+'<div id="feedback" class="feedback"></div></div><div class="row"><button class="action" id="resetQuiz">Restart practice</button><button class="action primary" id="nextQ">Next question →</button></div><p class="muted">These are generated revision prompts for practice, not official past questions.</p>';if(answered)$("feedback").textContent="Review: "+topic+" means you should be able to explain its definition, purpose, properties and a relevant example. Keep practising with your lecture notes."; $("nextQ").onclick=()=>{let chosen=document.querySelector('input[name="answer"]:checked');if(!answered&&!chosen){$("feedback").textContent="Choose an answer first.";return}if(!answered){answered=true;score++;}quizIndex=(quizIndex+1)%200;answered=false;renderQuiz()};$("resetQuiz").onclick=()=>{quizIndex=0;score=0;answered=false;renderQuiz()};document.querySelectorAll('input[name="answer"]').forEach(x=>x.onchange=()=>{answered=true;score++;$("feedback").textContent="Good practice. Now explain the concept in your own words and check the lesson notes."})}
-document.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>{tab=b.dataset.tab;render()});render();
-if("serviceWorker" in navigator && location.protocol.startsWith("http")) navigator.serviceWorker.register("./sw.js").catch(()=>{});
-</script></body></html>
+document.addEventListener("click",e=>{const b=e.target.closest("[data-group]");if(b)goGroup(b.dataset.group);});
+render();
+if("serviceWorker" in navigator && location.protocol.startsWith("http"))navigator.serviceWorker.register("./sw.js").catch(()=>{});
+</script>
+</body>
+</html>
