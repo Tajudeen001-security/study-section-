@@ -1,35 +1,33 @@
 # LASU First Semester Study Hub
 
-**By JagX & JRILICENSE**
+**BY JAGX & JRILICENSE**
 
-A phone-first study workspace for a student's LASU first-semester course outline.
+A phone-first LASU first-semester study workspace with a simple section → course → lesson flow.
 
 ## Learning flow
 
-1. Open the study hub.
-2. Choose a section: **Priority Study Courses**, **Other Compulsory Courses**, or **Elective Courses**.
-3. Pick a course from that section.
-4. The course opens directly to its **Lesson Notes**. Expand any topic to read the explanation, example or application, and exam guidance.
-5. Mark topics complete to track study progress, or switch to the Practice tab for revision prompts.
+1. Open the study home.
+2. Choose **Priority Study Courses**, **Other Compulsory Courses**, or **Elective Courses**.
+3. Select a course from that section.
+4. Open any topic under **Lesson Notes** to study its explanation, concept breakdown, worked example or application, and exam guidance.
+5. Mark topics complete to track progress, or switch to **Practice** to check understanding.
 
-## Included
+## Course coverage
 
 - 12 courses organized into three study sections.
-- Topic checklists with progress saved in the browser on the current device.
-- Expandable lesson notes, including selected topic-specific explanations and a study framework for the other outline topics.
-- A responsive website and installable web app.
-- An Android WebView app that opens the live study hub.
+- The supplied course outline is represented as individually titled topics.
+- Every listed topic has an authored note entry with a definition or foundation, explanation, example/application and exam guidance.
+- Notes include subject-specific material such as Python code examples, mathematical methods, statistics calculations, physics formulae and laboratory practice, biology concepts, chemistry equations, library research skills and Microsoft Word procedures.
+- Topic completion is saved locally on the device/browser.
 
-## Website
+## Website and Android
 
-The root `index.html` is deployed from the main branch on Vercel:
+Website: https://lasu-first-semester-study-hub.vercel.app/
 
-https://lasu-first-semester-study-hub.vercel.app/
-
-## Android build
-
-The GitHub Actions workflow **Build LASU Study Hub APK** compiles a debug APK. Open the repository's Actions tab, select the latest successful run, and download the `LASU-Study-Hub-APK` artifact. A debug APK is for testing and is not a Play Store release build.
+The root `index.html` is the responsive web app. The Android project is under `android/` and bundles the same study page for local fallback. The GitHub Actions workflow **Build LASU Study Hub APK** creates a debug APK artifact. A debug APK is intended for testing and is not a Play Store release build.
 
 ## Academic note
 
-This is based on the student's supplied course outline, not an officially verified LASU scheme. **PHY 103 is provisional** until confirmed with the lecturer. The practice prompts are generated revision aids, not official past questions or a verified bank of 200 distinct examination questions per course.
+The content follows the student's supplied outline; it is not an officially verified LASU course scheme. **PHY 103 remains provisional** until the lecturer confirms the correct elective outline. Use your lecturer's handouts and prescribed textbooks as the final authority, especially where course-specific terminology or conventions may differ.
+
+The practice prompts are revision aids generated from the lesson material. They are not official past questions or a verified bank of 200 distinct LASU examination questions per course.
