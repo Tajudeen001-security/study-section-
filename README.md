@@ -24,7 +24,7 @@ A phone-first LASU first-semester study workspace with a simple section → cour
 
 Website: https://lasu-first-semester-study-hub.vercel.app/
 
-The root `index.html` is the responsive web app. The Android project is under `android/` and bundles the same study page for local fallback. The GitHub Actions workflow **Build LASU Study Hub APK** creates a debug APK artifact. A debug APK is intended for testing and is not a Play Store release build.
+The root `index.html` is the responsive web app. The Android project is under `android/` and opens the complete bundled study page locally by default, so the notes and topic progress work without an internet connection. The GitHub Actions workflow **Build LASU Study Hub APK** creates a debug APK artifact. A debug APK is intended for testing and is not a Play Store release build.
 
 ## Academic note
 
