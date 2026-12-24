@@ -1,0 +1,5 @@
+plugins { id 'com.android.application' }
+android { namespace 'com.jagx.lasustudy'; compileSdk 35
+ defaultConfig { applicationId 'com.jagx.lasustudy'; minSdk 23; targetSdk 35; versionCode 1; versionName '1.0.0' }
+ buildTypes { debug { applicationIdSuffix '.debug' }; release { minifyEnabled false } }
+}
