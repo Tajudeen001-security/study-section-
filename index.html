@@ -54,6 +54,16 @@ footer{border-top:1px solid var(--line);text-align:center;color:var(--muted);pad
 button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 @media(max-width:850px){.section-grid,.course-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:570px){main{padding:22px 15px 50px}.top-inner{padding:11px 15px}.brand-icon{width:38px;height:38px}.top-right{font-size:10px}.stats{gap:8px}.stat{padding:12px}.stat b{font-size:21px}.section-grid,.course-grid{grid-template-columns:1fr}.section-card,.course-card{min-height:140px}.hero{border-radius:19px}.lesson-row{padding:11px}}
+
+/* Textbook reading treatment */
+.lesson-row:has(.lesson[open]){background:#14223a;border-color:#59658c}
+.lesson[open] .lesson-body{margin-top:16px;padding:18px clamp(14px,3vw,28px);background:#0b1424;border:1px solid #283650;border-radius:12px}
+.lesson-body h4{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#b7a9ff;margin:22px 0 8px;padding:7px 10px;border-left:3px solid var(--accent);background:#171d35;border-radius:0 7px 7px 0}
+.lesson-body h4:first-child{margin-top:4px}
+.lesson-body p{max-width:82ch;color:#e0e7f2;font-size:15px;line-height:1.9;margin:7px 0 18px;text-align:left}
+.lesson summary{padding:2px 0}
+.lesson[open] summary{padding-bottom:10px;border-bottom:1px solid #283650}
+.lesson-meta{letter-spacing:.02em}
 </style>
 </head>
 <body>
@@ -128,9 +138,9 @@ bindTopicControls(c);
 if(tab==="practice")renderQuiz();
 }
 function renderNotesHtml(c){
-return '<div class="panel-heading"><div><h2>Lesson notes</h2><p>Open any topic to read its full explanation and example.</p></div><span class="pill">'+c.topics.filter((t,i)=>isDone(c.code,i)).length+' / '+c.topics.length+' completed</span></div>'+
+return '<div class="panel-heading"><div><h2>Lesson notes</h2><p>Open a chapter for its foundation, detailed teaching, worked application and examination guidance.</p></div><span class="pill">'+c.topics.filter((t,i)=>isDone(c.code,i)).length+' / '+c.topics.length+' completed</span></div>'+
 '<div class="progress"><i style="width:'+Math.round(c.topics.filter((t,i)=>isDone(c.code,i)).length/c.topics.length*100)+'%"></i></div>'+
-'<div class="lesson-list">'+c.topics.map((t,i)=>{let d=lessonFor(c,t);return '<div class="lesson-row"><input class="lesson-check" type="checkbox" aria-label="Mark '+esc(t)+' completed" data-topic-check="'+i+'" '+(isDone(c.code,i)?"checked":"")+'><details class="lesson"><summary><span><span class="lesson-title">'+(i+1)+'. '+esc(t)+'</span><span class="lesson-meta">Study explanation · Example · Exam guidance</span></span></summary><div class="lesson-body"><h4>1. Meaning and foundation</h4><p>'+esc(d[0])+'</p><h4>2. Understand the concept</h4><p>'+esc(d[1])+'</p><h4>3. Worked example or application</h4><p>'+esc(d[2])+'</p><h4>4. Exam tips and common mistakes</h4><p>'+esc(d[3])+'</p></div></details></div>'}).join("")+'</div>';
+'<div class="lesson-list">'+c.topics.map((t,i)=>{let d=lessonFor(c,t);return '<div class="lesson-row"><input class="lesson-check" type="checkbox" aria-label="Mark '+esc(t)+' completed" data-topic-check="'+i+'" '+(isDone(c.code,i)?"checked":"")+'><details class="lesson"><summary><span><span class="lesson-title">'+(i+1)+'. '+esc(t)+'</span><span class="lesson-meta">Textbook chapter · 4 learning sections</span></span></summary><div class="lesson-body"><h4>1. Meaning and foundation</h4><p>'+esc(d[0])+'</p><h4>2. Understand the concept</h4><p>'+esc(d[1])+'</p><h4>3. Worked example or application</h4><p>'+esc(d[2])+'</p><h4>4. Exam tips and common mistakes</h4><p>'+esc(d[3])+'</p></div></details></div>'}).join("")+'</div>';
 }
 function bindTopicControls(c){
 app.querySelectorAll("[data-topic-check]").forEach(box=>box.onchange=()=>{saved[c.code+"-"+box.dataset.topicCheck]=box.checked;save();const panel=$("notesPanel");let progress=panel.querySelector(".progress i");const count=c.topics.filter((t,i)=>isDone(c.code,i)).length;panel.querySelector(".pill").textContent=count+" / "+c.topics.length+" completed";progress.style.width=Math.round(count/c.topics.length*100)+"%";});
@@ -154,6 +164,8 @@ else renderCourse();
 function lessonFor(c,t){
 const deep=window.DEEP_LESSONS && window.DEEP_LESSONS[c.code] && window.DEEP_LESSONS[c.code][t];
 if(deep) return deep;
+const expanded=window.makeDeepLesson && window.makeDeepLesson(c.code,c.name,t);
+if(expanded) return expanded;
 const exact={
 "Introduction to Python":["Python is a high-level, general-purpose programming language designed to make code readable. A program is a set of instructions that a computer follows to perform a task. Python is widely used in automation, data analysis, web development and artificial intelligence.","A Python program is normally written in a .py file and executed by the Python interpreter. The interpreter reads the instructions and reports syntax or runtime errors. Python uses indentation to show blocks of code, so consistent spacing is essential.","Example: print(2 + 3) displays 5. The print function sends information to the output screen, while the expression 2 + 3 is evaluated first.","Do not confuse Python with the interpreter: Python is the language; the interpreter is the program that executes Python code."],
 "Variables and constants":["A variable is a named reference used to store or refer to a value while a program runs. It lets a program keep information and use it later. In Python, a variable is created when a value is assigned to a name.","Example: score = 18 stores the value 18 under the name score. If the program later executes score = score + 2, the value becomes 20. Python determines the type from the assigned value.","Use meaningful names such as student_name or total_score. A constant is a value intended not to change; Python conventionally writes constant names in uppercase, such as MAX_SIZE = 100.","A common error is using a variable before assigning it, or misspelling its name."],
