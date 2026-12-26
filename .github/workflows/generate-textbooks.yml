@@ -1,0 +1,39 @@
+name: Generate LASU Course Textbooks
+on:
+  push:
+    branches: [main]
+    paths:
+      - "deep-lessons.js"
+      - "index.html"
+      - "scripts/generate_textbooks.py"
+      - ".github/workflows/generate-textbooks.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: write
+jobs:
+  build-textbooks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out study hub
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Install PDF library
+        run: python -m pip install --upgrade pip reportlab
+      - name: Generate twelve course textbooks
+        run: python scripts/generate_textbooks.py
+      - name: Upload all textbooks
+        uses: actions/upload-artifact@v4
+        with:
+          name: LASU-First-Semester-Textbooks-PDF
+          path: textbooks-pdf/
+          if-no-files-found: error
+          retention-days: 30
