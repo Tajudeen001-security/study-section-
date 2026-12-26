@@ -8,8 +8,8 @@ A phone-first LASU first-semester study workspace. The learning flow is **Study 
 
 - 12 courses organized into Priority Study Courses, Other Compulsory Courses and Electives.
 - The supplied outline is represented as 301 individually titled topics.
-- The lesson reader includes a dedicated set of 31 expanded, authored chapters across all 12 courses. Each expanded chapter contains a proper foundation, detailed explanation, a worked example and exam guidance. These are longer textbook-style lessons, not one-line definitions.
-- Other listed topics retain the existing topic-specific lesson entries and are being expanded in subsequent content batches.
+- All 301 individually titled topics across the 12 courses now open as four-part textbook-style chapters: **Meaning and foundation**, **Understand the concept**, **Worked example or application**, and **Exam tips and common mistakes**.
+- The 31 original authored chapters are preserved. Every other topic now has a course-aware chapter builder covering the correct discipline's concepts, formulas, calculations, practical methods or writing conventions rather than relying on the old generic fallback.
 - Topic completion is saved locally on the device/browser.
 
 ## Website and Android
