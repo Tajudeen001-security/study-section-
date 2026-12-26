@@ -455,6 +455,7 @@ window.DEEP_LESSONS = {
     if (/formatted assignment/i.test(t)) return pack("A formatted assignment is an academic document whose organization and appearance meet the lecturer's instructions. It may contain a title page, headings, paragraphs, tables, figures, page numbers, citations and a reference list.","Use heading styles for structure, a consistent body font, specified line spacing and margins, and automatic page numbering. Cite ideas and sources using the required style. Page breaks and section breaks should be used deliberately to control layout.","Create a document with a title page, introduction, numbered sections, conclusion and references. Use heading styles to organize the sections, insert page numbers and inspect the final pagination before exporting.","Check the lecturer's instructions rather than relying on a universal format. Proofread content and verify citations, tables, captions and page breaks. Save the editable version and the required submission copy.");
     return pack(f,e,x,q);
   }
+  window.makeDeepLesson = function(code, courseName, topic) {
     const refined = {
       "COS 101": {
         "System and application software": pack("System software manages hardware and provides the operating environment in which applications run. It includes operating systems, device drivers, firmware and system utilities. Application software is designed to help users complete particular tasks such as writing documents, analyzing data, communicating or editing images.","System software commonly starts and manages processes, memory, files, devices and access permissions. Application programs request services from the operating system rather than controlling every hardware detail directly. Utility programs perform maintenance functions such as backup, compression or malware scanning; drivers allow the OS to communicate with particular devices.","When a student prints an assignment, a word processor creates the document, the operating system manages the print queue, and a printer driver translates the request into commands understood by the printer. The word processor is application software; the OS and driver are system software.","Classify each example and explain its purpose. Do not confuse a utility with an operating system or assume that an application can work without system services. Give examples of both categories.")
@@ -495,7 +496,6 @@ window.DEEP_LESSONS = {
       }
     };
     if (refined[code] && refined[code][topic]) return refined[code][topic];
-  window.makeDeepLesson = function(code, courseName, topic) {
     if (code === "COS 107") return python(topic);
     if (code === "COS 101") return computing(topic);
     if (code === "CSC 131") return programmingLanguages(topic);
